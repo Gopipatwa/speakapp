@@ -10,6 +10,8 @@ import java.io.File
 import kotlin.coroutines.cancellation.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 
 /**
@@ -28,10 +30,15 @@ class PiperVoicePlayer private constructor(
 
     @Volatile private var speakingWithFallback = false
 
+    private val generating = Mutex()
+
     override suspend fun speak(text: String, audioId: String?, rate: Float) {
         if (!SpeakableText.hasWords(text)) return
         val audio = try {
-            withContext(Dispatchers.Default) { tts.generate(text, 0, rate.coerceIn(MIN_RATE, MAX_RATE)) }
+            // The engine is not safe to use from two threads at once: one line at a time.
+            generating.withLock {
+                withContext(Dispatchers.Default) { tts.generate(text, 0, rate.coerceIn(MIN_RATE, MAX_RATE)) }
+            }
         } catch (e: CancellationException) {
             throw e
         } catch (e: Exception) {

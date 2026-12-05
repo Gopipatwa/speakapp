@@ -10,8 +10,9 @@ pluginManagement {
 // sherpa-onnx is published only as a GitHub release AAR, not on Maven Central.
 // Fetch it once into a local Maven folder (git-ignored) and verify its checksum.
 run {
-    val version = "2.0.3"
-    val sha256 = "4c766e2e74c9d33d595338c21fe3b305c73ba45d47e96a235675c33142a2ec50"
+    // Stay on 1.13.x: 2.x removed the built-in espeak-ng step, so Piper voices produce no audio there.
+    val version = "1.13.8"
+    val sha256 = "633c24321e06b1fe79feafa03ea16cbc0f8a286641e2da3559bac91bdb13bd96"
     val dir = file("third_party/maven/com/k2fsa/sherpa/sherpa-onnx/$version")
     val aar = File(dir, "sherpa-onnx-$version.aar")
     if (!aar.exists()) {

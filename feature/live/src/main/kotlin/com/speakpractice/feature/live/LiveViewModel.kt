@@ -13,6 +13,7 @@ import com.speakpractice.core.llm.PromptBuilder
 import com.speakpractice.core.llm.SentenceSplitter
 import com.speakpractice.core.model.ChatTurn
 import com.speakpractice.core.model.EngineMeter
+import com.speakpractice.core.model.LiveVoiceEngine
 import com.speakpractice.core.model.ModelKind
 import com.speakpractice.core.model.PracticeMode
 import com.speakpractice.core.model.SessionRecord
@@ -21,6 +22,7 @@ import com.speakpractice.core.model.Utterance
 import com.speakpractice.core.model.VoiceGender
 import com.speakpractice.core.stt.SpeechToTextProvider
 import com.speakpractice.core.stt.SttEvent
+import com.speakpractice.core.tts.PiperVoicePlayer
 import com.speakpractice.core.tts.VoicePlayer
 import com.speakpractice.core.tts.VoicePlayerFactory
 import com.speakpractice.data.models.ModelCatalogRepository
@@ -29,10 +31,12 @@ import com.speakpractice.data.settings.SessionRepository
 import com.speakpractice.data.settings.SettingsRepository
 import dagger.hilt.android.lifecycle.HiltViewModel
 import javax.inject.Inject
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.channels.Channel
+import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -128,6 +132,12 @@ class LiveViewModel @Inject constructor(
                 return@launch
             }
             voice = voices.live(partner.voice, partner.voiceId)
+            val ownVoiceReady = s.liveVoiceEngine == LiveVoiceEngine.PIPER && partner.voiceId?.let(store::isInstalled) == true
+            if (ownVoiceReady && voice !is PiperVoicePlayer) {
+                _state.update {
+                    it.copy(error = "${partner.name}'s downloaded voice could not start on this phone, so the phone's voice is used.")
+                }
+            }
             router.startCall(AudioRouter.Output.SPEAKER)
             startedAt = System.currentTimeMillis()
             _state.update {
@@ -289,11 +299,12 @@ class LiveViewModel @Inject constructor(
      *
      * @return true when the partner said goodbye and wants to hang up.
      */
-    private suspend fun respond(userText: String): Boolean {
+    private suspend fun respond(userText: String): Boolean = coroutineScope {
         _state.update { it.copy(orb = OrbState.THINKING, partnerLine = "") }
         val sentences = Channel<String>(Channel.UNLIMITED)
         val full = StringBuilder()
-        val speaker = viewModelScope.launch { for (sentence in sentences) speak(sentence) }
+        // A child of the call loop: interrupting or ending the call stops this reply's voice too.
+        val speaker = launch { for (sentence in sentences) speak(sentence) }
         val splitter = SentenceSplitter()
         val sentAt = meter.now()
         var firstWordAt = -1L
@@ -312,6 +323,8 @@ class LiveViewModel @Inject constructor(
                 }
             }
         }
+        // Interrupted or hung up: stop here instead of treating it as a failed reply.
+        result.exceptionOrNull()?.let { if (it is CancellationException) throw it }
         ending.flush().takeIf { it.isNotEmpty() }?.let { rest ->
             full.append(rest)
             splitter.add(rest).forEach { sentences.send(it) }
@@ -334,7 +347,7 @@ class LiveViewModel @Inject constructor(
         sentences.close()
         addTurn(ChatTurn(false, reply.ifEmpty { FALLBACK }))
         speaker.join()
-        return ending.ended && reply.isNotEmpty()
+        ending.ended && reply.isNotEmpty()
     }
 
     private suspend fun speak(text: String) {
