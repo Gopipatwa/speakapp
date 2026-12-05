@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="permission_allow">Allow</string>
+    <string name="permission_allowed">Allowed</string>
+    <string name="permission_open_settings">Open settings</string>
+    <string name="permission_settings_help">Android will not ask again. In Settings, open Permissions and turn it on.</string>
+    <string name="permission_mic_title">Microphone</string>
+    <string name="permission_mic_reason">Speaking practice listens to you. Audio never leaves your phone.</string>
+    <string name="permission_notif_title">Daily reminders</string>
+    <string name="permission_notif_reason">A gentle nudge to practise each day. Optional.</string>
+    <string name="permission_bt_title">Bluetooth headset</string>
+    <string name="permission_bt_reason">Use your headset\'s microphone for clearer listening. Optional.</string>
+</resources>

@@ -1,0 +1,75 @@
+{
+  "id": "order-chai-and-snack",
+  "title": "Order chai and a snack",
+  "category": "food",
+  "difficulty": "easy",
+  "estimatedMinutes": 3,
+  "description": "Order a drink and a snack at a busy café counter.",
+  "hindiHint": "Café में drink और snack order करें। \"I would like…\" बोलें।",
+  "character": { "name": "Priya", "role": "café staff", "voice": "female" },
+  "start": "greet",
+  "turns": [
+    {
+      "id": "greet",
+      "line": "Hi, welcome! What would you like to drink?",
+      "variants": ["Hello! What can I get you to drink today?"],
+      "hint": "Say the drink you want, for example: I would like a masala chai.",
+      "expects": [
+        {
+          "id": "drink",
+          "keywords": ["chai", "tea", "coffee", "cappuccino", "latte", "lassi", "juice", "water"],
+          "examples": ["I would like a masala chai", "Can I get a cappuccino please", "One cold coffee please"],
+          "slots": [{ "name": "drink", "type": "oneOf", "options": ["masala chai", "chai", "tea", "cold coffee", "coffee", "cappuccino", "latte", "lassi", "juice", "water"] }],
+          "next": "size"
+        }
+      ]
+    },
+    {
+      "id": "size",
+      "line": "Sure, one {drink}. Regular or large?",
+      "hint": "Choose a size: Regular, please. Or: Large, please.",
+      "expects": [
+        { "id": "regular", "keywords": ["regular", "small", "normal"], "examples": ["Regular please"], "next": "snack" },
+        { "id": "large", "keywords": ["large", "big"], "examples": ["A large one please"], "next": "snack" }
+      ]
+    },
+    {
+      "id": "snack",
+      "line": "Would you like something to eat with that? We have samosa, sandwich and muffin.",
+      "hint": "Say yes with a snack, or say: No, thank you.",
+      "expects": [
+        {
+          "id": "yes-snack",
+          "keywords": ["samosa", "sandwich", "muffin", "cookie"],
+          "examples": ["Yes, one samosa please", "I will have a sandwich"],
+          "slots": [{ "name": "snack", "type": "oneOf", "options": ["samosa", "sandwich", "muffin", "cookie"] }],
+          "next": "here-or-takeaway"
+        },
+        { "id": "no-snack", "keywords": ["no", "nothing", "not today"], "examples": ["No thank you", "That's all"], "next": "here-or-takeaway" }
+      ]
+    },
+    {
+      "id": "here-or-takeaway",
+      "line": "Is that for here or to take away?",
+      "hint": "Say: For here, please. Or: Take away, please.",
+      "expects": [
+        { "id": "here", "keywords": ["here", "dine in", "eat in", "sit"], "examples": ["For here please"], "next": "pay" },
+        { "id": "takeaway", "keywords": ["take away", "takeaway", "parcel", "to go", "pack"], "examples": ["Take away please", "Please pack it"], "next": "pay" }
+      ]
+    },
+    {
+      "id": "pay",
+      "line": "That will be one hundred and forty rupees. How would you like to pay?",
+      "hint": "Say how you will pay: By UPI. By card. In cash.",
+      "expects": [
+        {
+          "id": "method",
+          "keywords": ["upi", "card", "cash", "gpay", "google pay", "paytm", "phonepe", "scan"],
+          "examples": ["I will pay by UPI", "Can I pay by card", "In cash please"],
+          "next": "bye"
+        }
+      ]
+    },
+    { "id": "bye", "line": "Perfect, thank you! Your order will be ready in two minutes.", "end": true }
+  ]
+}

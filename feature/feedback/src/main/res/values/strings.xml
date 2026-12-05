@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feedback_title">How you did</string>
+    <string name="feedback_none">No session to show yet.</string>
+    <string name="feedback_pace">Words per minute</string>
+    <string name="feedback_streak">Daily streak</string>
+    <string name="feedback_days">days in a row</string>
+    <string name="feedback_fillers">Filler words</string>
+    <string name="feedback_no_fillers">None. Very clear speaking!</string>
+    <string name="feedback_hit">Phrases you used</string>
+    <string name="feedback_missed">Phrases to practise</string>
+    <string name="feedback_next">Try this next</string>
+    <string name="feedback_done">Done</string>
+    <string name="pace_no_data">Speak a little more to measure pace</string>
+    <string name="pace_slow">A bit slow; that is fine while learning</string>
+    <string name="pace_good">A comfortable, natural pace</string>
+    <string name="pace_fast">Quite fast; slow down a little</string>
+    <string name="suggest_speak_more">Try answering in full sentences, for example \"I would like…\" instead of one word.</string>
+    <string name="suggest_slow_down">Pause briefly between sentences. Slower speech sounds more confident.</string>
+    <string name="suggest_speed_up">Repeat this scenario once more; it will feel easier and faster.</string>
+    <string name="suggest_fillers">Replace \"um\" with a short silent pause. Silence sounds calm.</string>
+    <string name="suggest_missed">Practise the phrases above aloud three times, then try the scenario again.</string>
+    <string name="suggest_harder">Great work! Try a medium or hard scenario next.</string>
+</resources>

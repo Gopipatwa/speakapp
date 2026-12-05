@@ -1,0 +1,80 @@
+{
+  "id": "report-a-lost-phone",
+  "title": "Report a lost phone",
+  "category": "emergencies",
+  "difficulty": "medium",
+  "estimatedMinutes": 4,
+  "description": "Tell a police officer what happened, where and when, and describe the phone.",
+  "hindiHint": "Police को बताएँ phone कहाँ और कब खोया, और उसका colour और model।",
+  "character": { "name": "Inspector Rao", "role": "police officer", "voice": "male" },
+  "start": "greet",
+  "turns": [
+    {
+      "id": "greet",
+      "line": "Good evening. What is the problem?",
+      "hint": "Say: I have lost my phone. Or: Someone stole my phone.",
+      "expects": [
+        { "id": "lost", "keywords": ["lost", "missing", "can't find", "cannot find"], "examples": ["I have lost my phone"], "next": "where" },
+        { "id": "stolen", "keywords": ["stole", "stolen", "snatched", "theft", "pickpocket"], "examples": ["Someone stole my phone"], "next": "where" }
+      ]
+    },
+    {
+      "id": "where",
+      "line": "I am sorry to hear that. Where did this happen?",
+      "hint": "Say a place: In the bus. Or: At the market near the station.",
+      "expects": [
+        {
+          "id": "place",
+          "keywords": ["bus", "train", "metro", "auto", "taxi", "market", "station", "road", "mall", "park", "office", "near"],
+          "examples": ["In the bus near the railway station", "At the vegetable market"],
+          "next": "when"
+        }
+      ]
+    },
+    {
+      "id": "when",
+      "line": "And at what time?",
+      "hint": "Say: Around six o'clock this evening.",
+      "expects": [
+        {
+          "id": "time",
+          "keywords": ["o'clock", "pm", "am", "evening", "morning", "afternoon", "hour", "minutes", "ago", "today"],
+          "patterns": ["\\b\\d{1,2}\\b"],
+          "examples": ["Around six o'clock this evening", "About one hour ago"],
+          "next": "describe"
+        }
+      ]
+    },
+    {
+      "id": "describe",
+      "line": "Please describe the phone. Which brand and colour?",
+      "hint": "Say: It is a black Samsung phone with a blue cover.",
+      "expects": [
+        {
+          "id": "phone",
+          "keywords": ["samsung", "iphone", "apple", "redmi", "xiaomi", "oneplus", "vivo", "oppo", "realme", "motorola", "pixel", "black", "white", "blue", "silver", "gold", "cover"],
+          "examples": ["It is a black Samsung phone with a blue cover"],
+          "next": "contact"
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "line": "Thank you. Please write your name and another phone number on this form. Have you blocked your SIM card?",
+      "hint": "Say: Not yet, I will call the company now. Or: Yes, I already blocked it.",
+      "expects": [
+        { "id": "not-yet", "keywords": ["not yet", "no", "will", "now"], "examples": ["Not yet, I will call the company now"], "next": "advice" },
+        { "id": "done", "keywords": ["yes", "already", "blocked", "done"], "examples": ["Yes, I already blocked it"], "next": "advice" }
+      ]
+    },
+    {
+      "id": "advice",
+      "line": "Good. Keep this complaint number. We will call you if we find it.",
+      "hint": "Say: Thank you, officer.",
+      "expects": [
+        { "id": "thanks", "keywords": ["thank", "thanks", "ok", "okay"], "examples": ["Thank you, officer"], "next": "bye" }
+      ]
+    },
+    { "id": "bye", "line": "Take care, and keep your things safe.", "end": true }
+  ]
+}

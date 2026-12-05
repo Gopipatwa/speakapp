@@ -1,0 +1,361 @@
+{
+  "models": [
+    {
+      "id": "gemma3-270m",
+      "kind": "chat",
+      "engine": "litertlm",
+      "displayName": "Gemma 3 270M",
+      "description": "Fastest. Instant replies on low-end phones; simple language.",
+      "sizeBytes": 304087040,
+      "minRamGb": 3,
+      "speedTier": "fastest",
+      "requiresToken": true,
+      "licence": "Gemma Terms of Use",
+      "licenceUrl": "https://ai.google.dev/gemma/terms",
+      "files": [
+        {
+          "url": "https://huggingface.co/litert-community/gemma-3-270m-it/resolve/main/gemma3-270m-it-q8.litertlm",
+          "fileName": "gemma3-270m-it-q8.litertlm",
+          "sha256": "757e9119fa5bd667a2774fb470ac4afcd3190a21c677f8e69a5d6bc908abdd63",
+          "sizeBytes": 304087040
+        }
+      ]
+    },
+    {
+      "id": "qwen3_5-0_8b",
+      "kind": "chat",
+      "engine": "litertlm",
+      "displayName": "Qwen3.5 0.8B",
+      "description": "Balanced. Good replies on most phones with 4 GB+ RAM. Downloads without sign-in.",
+      "sizeBytes": 486539264,
+      "minRamGb": 4,
+      "speedTier": "balanced",
+      "recommended": true,
+      "licence": "Apache 2.0",
+      "licenceUrl": "https://huggingface.co/litert-community/Qwen3.5-0.8B",
+      "files": [
+        {
+          "url": "https://huggingface.co/litert-community/Qwen3.5-0.8B/resolve/main/Qwen3.5-0.8B_mixed48_h1024.litertlm",
+          "fileName": "Qwen3.5-0.8B_mixed48_h1024.litertlm",
+          "sha256": "61c65dbcaa86461184df1b60a82941c5d3e65fb535411d1b2192ccf222e98b35",
+          "sizeBytes": 486539264
+        }
+      ]
+    },
+    {
+      "id": "gemma3-1b",
+      "kind": "chat",
+      "engine": "litertlm",
+      "displayName": "Gemma 3 1B",
+      "description": "Natural, friendly replies on phones with 4 GB+ RAM.",
+      "sizeBytes": 584056832,
+      "minRamGb": 4,
+      "speedTier": "balanced",
+      "requiresToken": true,
+      "licence": "Gemma Terms of Use",
+      "licenceUrl": "https://ai.google.dev/gemma/terms",
+      "files": [
+        {
+          "url": "https://huggingface.co/litert-community/Gemma3-1B-IT/resolve/main/gemma3-1b-it-int4.litertlm",
+          "fileName": "gemma3-1b-it-int4.litertlm",
+          "sha256": "1325ae366d31950f137c9c357b9fa89448b176d76998180c08ceaca78bba98be",
+          "sizeBytes": 584056832
+        }
+      ]
+    },
+    {
+      "id": "gemma4-e2b",
+      "kind": "chat",
+      "engine": "litertlm",
+      "displayName": "Gemma 4 E2B",
+      "description": "Best. For new flagship phones with 6 GB+ RAM and a fast GPU.",
+      "sizeBytes": 2588934144,
+      "minRamGb": 6,
+      "speedTier": "best",
+      "licence": "Gemma Terms of Use",
+      "licenceUrl": "https://ai.google.dev/gemma/terms",
+      "files": [
+        {
+          "url": "https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm/resolve/main/gemma-4-E2B-it.litertlm",
+          "fileName": "gemma-4-E2B-it.litertlm",
+          "sha256": "181938105e0eefd105961417e8da75903eacda102c4fce9ce90f50b97139a63c",
+          "sizeBytes": 2588934144
+        }
+      ]
+    },
+    {
+      "id": "moonshine-tiny-en",
+      "kind": "stt",
+      "engine": "moonshine",
+      "displayName": "Moonshine Tiny (English)",
+      "description": "Small, fast speech recognition. Default listener.",
+      "sizeBytes": 107600538,
+      "licence": "MIT",
+      "licenceUrl": "https://github.com/usefulsensors/moonshine",
+      "files": [
+        {
+          "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-moonshine-tiny-en-int8.tar.bz2",
+          "fileName": "sherpa-onnx-moonshine-tiny-en-int8.tar.bz2",
+          "sizeBytes": 107600538,
+          "archive": true
+        }
+      ]
+    },
+    {
+      "id": "whisper-tiny-en",
+      "kind": "stt",
+      "engine": "whisper",
+      "displayName": "Whisper tiny.en",
+      "description": "Fallback listener; try it if Moonshine mishears your accent.",
+      "sizeBytes": 118071777,
+      "licence": "MIT",
+      "licenceUrl": "https://github.com/openai/whisper",
+      "files": [
+        {
+          "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-tiny.en.tar.bz2",
+          "fileName": "sherpa-onnx-whisper-tiny.en.tar.bz2",
+          "sizeBytes": 118071777,
+          "archive": true
+        }
+      ]
+    },
+    {
+      "id": "silero-vad",
+      "kind": "vad",
+      "engine": "silero",
+      "displayName": "Silero voice detection",
+      "description": "Notices exactly when you stop speaking.",
+      "sizeBytes": 643854,
+      "licence": "MIT",
+      "licenceUrl": "https://github.com/snakers4/silero-vad",
+      "files": [
+        {
+          "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/silero_vad.onnx",
+          "fileName": "silero_vad.onnx",
+          "sha256": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6",
+          "sizeBytes": 643854
+        }
+      ]
+    },
+    {
+      "id": "piper-alba-female",
+      "kind": "tts",
+      "engine": "piper",
+      "voiceGender": "female",
+      "displayName": "Alba (female, Scottish)",
+      "description": "Neural voice of Dr Iyer. Calm and clear.",
+      "sizeBytes": 67212349,
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_GB/alba/medium/MODEL_CARD",
+      "files": [
+        {
+          "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_GB-alba-medium.tar.bz2",
+          "fileName": "vits-piper-en_GB-alba-medium.tar.bz2",
+          "sha256": "fcd45962906933eec4431d3688f7d74aaac8713c87c6717f91fd3b23463aa1a1",
+          "sizeBytes": 67212349,
+          "archive": true
+        }
+      ],
+      "accent": "Scottish English",
+      "sampleUrl": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_GB/alba/medium/samples/speaker_0.mp3"
+    },
+    {
+      "id": "piper-northern-male",
+      "kind": "tts",
+      "engine": "piper",
+      "voiceGender": "male",
+      "displayName": "Northern English (male)",
+      "description": "Extra male voice, used when a partner's own voice is not downloaded.",
+      "sizeBytes": 67210490,
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_GB/northern_english_male/medium/MODEL_CARD",
+      "files": [
+        {
+          "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_GB-northern_english_male-medium.tar.bz2",
+          "fileName": "vits-piper-en_GB-northern_english_male-medium.tar.bz2",
+          "sha256": "2bb2c1e709f58c11f17c693b3b38f500e110e7f54f2651774ec48b8d41f12c55",
+          "sizeBytes": 67210490,
+          "archive": true
+        }
+      ],
+      "accent": "Northern English",
+      "sampleUrl": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_GB/northern_english_male/medium/samples/speaker_0.mp3"
+    },
+    {
+      "id": "piper-kristin",
+      "kind": "tts",
+      "engine": "piper",
+      "voiceGender": "female",
+      "displayName": "Kristin (female, American)",
+      "description": "Neural voice of Asha, your friend. Warm and friendly.",
+      "sizeBytes": 20882061,
+      "licence": "Public domain",
+      "licenceUrl": "https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/kristin/medium/MODEL_CARD",
+      "accent": "American English",
+      "sampleUrl": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/kristin/medium/samples/speaker_0.mp3",
+      "files": [
+        {
+          "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_US-kristin-medium-int8.tar.bz2",
+          "fileName": "vits-piper-en_US-kristin-medium-int8.tar.bz2",
+          "sha256": "16289d7ee8e6b2311a0a0af6531a55f498f82499644a1bb6fddb991fe6fa950c",
+          "sizeBytes": 20882061,
+          "archive": true
+        }
+      ]
+    },
+    {
+      "id": "piper-cori",
+      "kind": "tts",
+      "engine": "piper",
+      "voiceGender": "female",
+      "displayName": "Cori (female, British)",
+      "description": "Neural voice of Ms Kapoor, the interviewer. Polite and formal.",
+      "sizeBytes": 20768736,
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_GB/cori/medium/MODEL_CARD",
+      "accent": "British English",
+      "sampleUrl": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_GB/cori/medium/samples/speaker_0.mp3",
+      "files": [
+        {
+          "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_GB-cori-medium-int8.tar.bz2",
+          "fileName": "vits-piper-en_GB-cori-medium-int8.tar.bz2",
+          "sha256": "169ca8aff3adb271f009a4924c99928a811dbf2b52eaca2dbb460e8c34478c93",
+          "sizeBytes": 20768736,
+          "archive": true
+        }
+      ]
+    },
+    {
+      "id": "piper-ljspeech",
+      "kind": "tts",
+      "engine": "piper",
+      "voiceGender": "female",
+      "displayName": "Linda (female, American)",
+      "description": "Neural voice of Priya, at the restaurant. Bright and clear.",
+      "sizeBytes": 21090429,
+      "licence": "Public domain",
+      "licenceUrl": "https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD",
+      "accent": "American English",
+      "sampleUrl": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/ljspeech/medium/samples/speaker_0.mp3",
+      "files": [
+        {
+          "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_US-ljspeech-medium-int8.tar.bz2",
+          "fileName": "vits-piper-en_US-ljspeech-medium-int8.tar.bz2",
+          "sha256": "24dc3bd77dd48c291e52c297878d3437c9492f245d823d7f6a06c4bbb67f4b6b",
+          "sizeBytes": 21090429,
+          "archive": true
+        }
+      ]
+    },
+    {
+      "id": "piper-vctk-p239",
+      "kind": "tts",
+      "engine": "piper",
+      "voiceGender": "female",
+      "displayName": "Pippa (female, English)",
+      "description": "Neural voice of Neha, your colleague. Young and lively.",
+      "sizeBytes": 23366127,
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_GB/vctk/medium/MODEL_CARD",
+      "accent": "Southern English",
+      "sampleUrl": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_GB/vctk/medium/samples/speaker_0.mp3",
+      "files": [
+        {
+          "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_GB-vctk-medium-int8.tar.bz2",
+          "fileName": "vits-piper-en_GB-vctk-medium-int8.tar.bz2",
+          "sha256": "a506a3798c69bd9116f07d6ee6d4a502dd9e35742349fd56bafa192acba93f95",
+          "sizeBytes": 23366127,
+          "archive": true
+        }
+      ]
+    },
+    {
+      "id": "piper-bryce",
+      "kind": "tts",
+      "engine": "piper",
+      "voiceGender": "male",
+      "displayName": "Bryce (male, American)",
+      "description": "Neural voice of Rohan, your friend. Relaxed and casual.",
+      "sizeBytes": 20910568,
+      "licence": "Public domain",
+      "licenceUrl": "https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/bryce/medium/MODEL_CARD",
+      "accent": "American English",
+      "sampleUrl": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/bryce/medium/samples/speaker_0.mp3",
+      "files": [
+        {
+          "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_US-bryce-medium-int8.tar.bz2",
+          "fileName": "vits-piper-en_US-bryce-medium-int8.tar.bz2",
+          "sha256": "89cd4f464c91579440565927bfca9d26555f577c4e37431167568c934fdb82f6",
+          "sizeBytes": 20910568,
+          "archive": true
+        }
+      ]
+    },
+    {
+      "id": "piper-joe",
+      "kind": "tts",
+      "engine": "piper",
+      "voiceGender": "male",
+      "displayName": "Joe (male, American)",
+      "description": "Neural voice of Ramesh, the shopkeeper. Friendly and easy-going.",
+      "sizeBytes": 21230019,
+      "licence": "CC0",
+      "licenceUrl": "https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/joe/medium/MODEL_CARD",
+      "accent": "American English",
+      "sampleUrl": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/joe/medium/samples/speaker_0.mp3",
+      "files": [
+        {
+          "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_US-joe-medium-int8.tar.bz2",
+          "fileName": "vits-piper-en_US-joe-medium-int8.tar.bz2",
+          "sha256": "644527f29eca0ada5595d7b6e4daf6388f5ac0c4870b4d42996a6687fcefeb37",
+          "sizeBytes": 21230019,
+          "archive": true
+        }
+      ]
+    },
+    {
+      "id": "piper-john",
+      "kind": "tts",
+      "engine": "piper",
+      "voiceGender": "male",
+      "displayName": "John (male, American)",
+      "description": "Neural voice of Vikram, at the travel desk. Clear and helpful.",
+      "sizeBytes": 20800096,
+      "licence": "Public domain",
+      "licenceUrl": "https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/john/medium/MODEL_CARD",
+      "accent": "American English",
+      "sampleUrl": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/john/medium/samples/speaker_0.mp3",
+      "files": [
+        {
+          "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_US-john-medium-int8.tar.bz2",
+          "fileName": "vits-piper-en_US-john-medium-int8.tar.bz2",
+          "sha256": "2ea2f6cf88bba033be71c941d00cd4d2af35d23655b5d68b7fe8239d519f17b4",
+          "sizeBytes": 20800096,
+          "archive": true
+        }
+      ]
+    },
+    {
+      "id": "piper-norman",
+      "kind": "tts",
+      "engine": "piper",
+      "voiceGender": "male",
+      "displayName": "Norman (male, American)",
+      "description": "Neural voice of Arjun, in customer care. Calm and patient.",
+      "sizeBytes": 20987233,
+      "licence": "Public domain",
+      "licenceUrl": "https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/norman/medium/MODEL_CARD",
+      "accent": "American English",
+      "sampleUrl": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/norman/medium/samples/speaker_0.mp3",
+      "files": [
+        {
+          "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_US-norman-medium-int8.tar.bz2",
+          "fileName": "vits-piper-en_US-norman-medium-int8.tar.bz2",
+          "sha256": "cb481a514bc213ccf3899391c0f27fdcc4e4b814ec30496f28089a027b5aa01b",
+          "sizeBytes": 20987233,
+          "archive": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Settings</string>
+    <string name="settings_voice">Practice partner voice</string>
+    <string name="voice_female">Female</string>
+    <string name="voice_male">Male</string>
+    <string name="settings_speed">Speech speed: %1$s×</string>
+    <string name="settings_listener">Listening engine</string>
+    <string name="stt_moonshine">Moonshine</string>
+    <string name="stt_whisper">Whisper</string>
+    <string name="stt_system">Android</string>
+    <string name="settings_listener_help">Moonshine and Whisper work fully offline after a one-time download (Models tab). Until then the phone\'s own recogniser is used.</string>
+    <string name="settings_live_voice">Live chat voice</string>
+    <string name="live_voice_system">Indian English (phone)</string>
+    <string name="live_voice_piper">Piper (download)</string>
+    <string name="settings_hindi">Show Hindi hints</string>
+    <string name="settings_reminders">Daily practice reminder</string>
+    <string name="settings_token">Hugging Face token (optional)</string>
+    <string name="settings_token_hint">hf_…</string>
+    <string name="settings_token_help">Gemma models need you to accept Google\'s licence on huggingface.co and paste a read token here. It is stored only on this phone and sent only to huggingface.co. Or use Import file on the Models tab.</string>
+    <string name="settings_about">About</string>
+    <string name="settings_about_body">Everything runs on your phone. Nothing you say is sent to a server. Internet is used only to download optional models once. Speech: sherpa-onnx (Apache 2.0), Moonshine (MIT), Whisper (MIT), Silero VAD (MIT), Piper voices (CC BY 4.0). Chat: LiteRT-LM (Apache 2.0) with Qwen (Apache 2.0) or Gemma (Gemma Terms of Use).</string>
+    <string name="reminder_channel">Practice reminders</string>
+    <string name="reminder_title">Time to practise speaking</string>
+    <string name="reminder_text">Five minutes today keeps your streak going.</string>
+    <string name="settings_token_save">Save token</string>
+    <string name="settings_token_remove">Remove</string>
+    <string name="settings_token_saved">Saved on this phone</string>
+    <string name="settings_token_unsaved">Not saved yet. Tap Save token.</string>
+    <string name="settings_token_invalid">Hugging Face tokens start with hf_</string>
+    <string name="settings_token_show">Show</string>
+    <string name="settings_token_hide">Hide</string>
+</resources>

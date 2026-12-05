@@ -1,0 +1,61 @@
+{
+  "id": "call-customer-care",
+  "title": "Call customer care about a late order",
+  "category": "phone-calls",
+  "difficulty": "medium",
+  "estimatedMinutes": 4,
+  "description": "Explain the problem, give your order number and ask for a solution.",
+  "hindiHint": "Customer care को problem बताएँ और order number दें।",
+  "character": { "name": "Neha", "role": "customer care agent", "voice": "female" },
+  "start": "greet",
+  "turns": [
+    {
+      "id": "greet",
+      "line": "Thank you for calling QuickKart. My name is Neha. How may I help you?",
+      "hint": "Say: My order has not arrived yet.",
+      "expects": [
+        { "id": "late", "keywords": ["not arrived", "not received", "late", "delay", "delayed", "where is my order", "not delivered"], "examples": ["My order has not arrived yet"], "next": "order-number" },
+        { "id": "damaged", "keywords": ["damaged", "broken", "wrong", "defective"], "examples": ["I received a damaged product"], "next": "order-number" }
+      ]
+    },
+    {
+      "id": "order-number",
+      "line": "I am sorry to hear that. Can you please tell me your order number?",
+      "hint": "Read some digits: It is four five six seven eight.",
+      "expects": [
+        {
+          "id": "number",
+          "patterns": ["\\d", "\\b(one|two|three|four|five|six|seven|eight|nine|zero)\\b"],
+          "examples": ["It is four five six seven eight"],
+          "next": "check"
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "line": "Thank you. I can see it is stuck at the warehouse. Would you like a refund or a new delivery date?",
+      "hint": "Say: I would like a refund. Or: Please deliver it by Friday.",
+      "expects": [
+        { "id": "refund", "keywords": ["refund", "money back", "cancel"], "examples": ["I would like a refund please"], "next": "refund" },
+        { "id": "deliver", "keywords": ["deliver", "delivery", "date", "send", "friday", "tomorrow", "soon"], "examples": ["Please deliver it by Friday"], "next": "deliver" }
+      ]
+    },
+    {
+      "id": "refund",
+      "line": "Done. The refund will reach your account in five to seven working days. Is there anything else?",
+      "hint": "Say: No, thank you for your help.",
+      "expects": [
+        { "id": "done", "keywords": ["no", "thank", "that's all", "nothing"], "examples": ["No, thank you for your help"], "next": "bye" }
+      ]
+    },
+    {
+      "id": "deliver",
+      "line": "I have arranged delivery by Friday, with free shipping for the delay. Anything else?",
+      "hint": "Say: No, thank you. That is great.",
+      "expects": [
+        { "id": "done", "keywords": ["no", "thank", "great", "that's all", "nothing"], "examples": ["No, thank you, that is great"], "next": "bye" }
+      ]
+    },
+    { "id": "bye", "line": "Thank you for your patience. Have a good day!", "end": true }
+  ]
+}

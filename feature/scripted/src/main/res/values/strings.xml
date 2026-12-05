@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="scripted_back">Back</string>
+    <string name="scripted_loading">Getting the scene ready</string>
+    <string name="scripted_replay">Replay</string>
+    <string name="scripted_slow">Slower</string>
+    <string name="scripted_normal">Normal</string>
+    <string name="scripted_hint">Hint</string>
+    <string name="scripted_skip">Skip</string>
+    <string name="orb_idle">Ready</string>
+    <string name="orb_listening">Listening to you</string>
+    <string name="orb_thinking">Thinking</string>
+    <string name="orb_speaking">Speaking. Tap to answer now.</string>
+</resources>

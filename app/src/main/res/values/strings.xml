@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Speak Practice</string>
+    <string name="nav_home">Practice</string>
+    <string name="nav_stats">Progress</string>
+    <string name="nav_models">Models</string>
+    <string name="nav_settings">Settings</string>
+    <string name="bt_dismiss">Not now</string>
+</resources>

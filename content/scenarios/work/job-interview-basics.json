@@ -1,0 +1,93 @@
+{
+  "id": "job-interview-basics",
+  "title": "Job interview: the first questions",
+  "category": "work",
+  "difficulty": "hard",
+  "estimatedMinutes": 6,
+  "description": "Introduce yourself, talk about your strengths and ask a good question.",
+  "hindiHint": "Interview में अपना परिचय दें, strengths बताएँ, और अंत में एक सवाल पूछें।",
+  "character": { "name": "Ms Kapoor", "role": "interviewer", "voice": "female" },
+  "start": "greet",
+  "turns": [
+    {
+      "id": "greet",
+      "line": "Good morning. Thank you for coming. Please, tell me about yourself.",
+      "hint": "Start with: My name is …, I have studied … and I have worked as …",
+      "expects": [
+        {
+          "id": "intro",
+          "keywords": ["my name", "i am", "studied", "graduate", "degree", "experience", "worked", "working", "years", "b com", "b tech", "engineering", "college"],
+          "examples": ["My name is Ravi and I have three years of experience in sales", "I am a commerce graduate from Delhi University"],
+          "next": "why"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "line": "Thank you. Why do you want to work with our company?",
+      "hint": "Say: I want to work here because your company … and I want to learn …",
+      "expects": [
+        {
+          "id": "reason",
+          "keywords": ["because", "grow", "learn", "growth", "reputation", "good company", "culture", "opportunity", "career", "products"],
+          "examples": ["Because your company has a great reputation and I want to grow my career"],
+          "next": "strength"
+        }
+      ]
+    },
+    {
+      "id": "strength",
+      "line": "What would you say is your biggest strength?",
+      "hint": "Name one strength with an example: I am hardworking. For example, …",
+      "expects": [
+        {
+          "id": "strength",
+          "keywords": ["hardworking", "hard working", "team", "punctual", "communication", "quick learner", "honest", "problem", "leadership", "organised", "organized", "patient"],
+          "examples": ["I am a quick learner and I work well in a team"],
+          "next": "weakness"
+        }
+      ]
+    },
+    {
+      "id": "weakness",
+      "line": "And what is one area you want to improve?",
+      "hint": "Be honest and positive: I am working on my public speaking.",
+      "expects": [
+        {
+          "id": "weakness",
+          "keywords": ["improve", "working on", "weakness", "public speaking", "english", "time management", "nervous", "learning", "delegate"],
+          "examples": ["I am working on my public speaking", "I want to improve my time management"],
+          "next": "salary"
+        }
+      ]
+    },
+    {
+      "id": "salary",
+      "line": "That is a good answer. What are your salary expectations?",
+      "hint": "Say: I expect around … lakh per year, but I am open to discussion.",
+      "expects": [
+        {
+          "id": "salary",
+          "keywords": ["lakh", "lakhs", "per annum", "per month", "thousand", "negotiable", "open", "discussion", "industry standard", "ctc"],
+          "examples": ["I expect around four lakh per year, but I am open to discussion"],
+          "next": "your-questions"
+        }
+      ]
+    },
+    {
+      "id": "your-questions",
+      "line": "Thank you. Do you have any questions for me?",
+      "hint": "Ask one: What does a typical day look like in this role?",
+      "expects": [
+        {
+          "id": "question",
+          "keywords": ["what", "how", "when", "team", "training", "typical day", "next step", "growth", "role"],
+          "examples": ["What does a typical day look like in this role", "What are the next steps"],
+          "next": "close"
+        },
+        { "id": "none", "keywords": ["no", "nothing"], "examples": ["No, I think you have covered everything"], "next": "close" }
+      ]
+    },
+    { "id": "close", "line": "Thank you for your time. We will contact you within a week.", "end": true }
+  ]
+}

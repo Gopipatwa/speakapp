@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Your progress</string>
+    <string name="stats_loading">Adding up your practice…</string>
+    <string name="stats_section_you">How you are speaking</string>
+    <string name="stats_section_engines">How fast this phone runs</string>
+    <string name="stats_show_table">Table</string>
+    <string name="stats_show_chart">Chart</string>
+
+    <string name="stats_empty_title">No practice yet</string>
+    <string name="stats_empty_body">Finish one conversation and your pace, filler words and streak will show up here.</string>
+    <string name="stats_empty_action">Start practising</string>
+
+    <string name="stats_sessions">Sessions</string>
+    <string name="stats_sessions_split">%1$d scenarios · %2$d chats</string>
+    <string name="stats_minutes">Minutes</string>
+    <string name="stats_minutes_speaking">%1$d min of you speaking</string>
+    <string name="stats_streak">Day streak</string>
+    <string name="stats_streak_best">Best: %1$d days</string>
+    <string name="stats_words">Words spoken</string>
+    <string name="stats_active_days">On %1$d days</string>
+
+    <string name="stats_week_title">This week</string>
+    <string name="stats_week_takeaway">%1$d min over %2$d days</string>
+    <string name="stats_week_readout">%1$s: %2$s min</string>
+    <string name="stats_minutes_value">%1$s min</string>
+
+    <string name="stats_pace_title">Speaking pace</string>
+    <string name="stats_pace_takeaway">Average %1$d words a minute</string>
+    <string name="stats_pace_up">up %1$d from before</string>
+    <string name="stats_pace_down">down %1$d from before</string>
+    <string name="stats_pace_readout">%1$s: %2$d words a minute</string>
+    <string name="stats_pace_band">Comfortable pace, %1$d–%2$d words a minute</string>
+    <string name="stats_pace_good">Comfortable pace</string>
+    <string name="stats_pace_slow">A little slow: try longer answers</string>
+    <string name="stats_pace_fast">A little fast: pause between ideas</string>
+    <string name="stats_wpm_value">%1$d wpm</string>
+
+    <string name="stats_fillers_title">Filler words</string>
+    <string name="stats_fillers_takeaway">%1$s per 100 words</string>
+    <string name="stats_fillers_readout">%1$s: %2$s per 100 words</string>
+    <string name="stats_fillers_band">Natural range, up to 3 per 100 words</string>
+    <string name="stats_fillers_top">Your most used</string>
+    <string name="stats_per100_value">%1$s per 100</string>
+
+    <string name="stats_understood_title">Understood first time</string>
+    <string name="stats_understood_takeaway">%1$d scenarios finished, %2$d different</string>
+    <string name="stats_first_try">of your answers</string>
+    <string name="stats_first_try_count">First try</string>
+    <string name="stats_after_retry">After one more try</string>
+    <string name="stats_moved_on">Moved on</string>
+    <string name="stats_skipped">Skipped</string>
+    <string name="stats_hints">Hints shown</string>
+
+    <string name="stats_categories_title">What you practise</string>
+    <string name="stats_categories_takeaway">Most often: %1$s</string>
+
+    <string name="stats_bests_title">Personal bests</string>
+    <string name="stats_best_streak">Longest streak</string>
+    <string name="stats_best_pace">Fastest comfortable pace</string>
+    <string name="stats_best_longest">Longest session</string>
+    <string name="stats_best_words">Most words in a session</string>
+    <string name="stats_best_clean">Fewest filler words</string>
+    <string name="stats_days_value">%1$d days</string>
+
+    <string name="stats_engine_title">Engine speed</string>
+    <string name="stats_engine_takeaway">Measured on this phone during your sessions. Lower is better for times.</string>
+    <string name="stats_engine_empty">Numbers appear after your first session.</string>
+    <string name="stats_engine_stt">Understanding you (%1$s)</string>
+    <string name="stats_engine_voice">Voice starts speaking</string>
+    <string name="stats_engine_first_word">Reply starts (%1$s)</string>
+    <string name="stats_engine_wps">Reply speed (%1$s)</string>
+    <string name="stats_engine_load">Model loads (%1$s)</string>
+    <string name="stats_engine_speed_test">Test model speed</string>
+    <string name="stats_ms_value">%1$d ms</string>
+    <string name="stats_ms_detail">Slowest 10%%: %1$d ms · %2$d measurements</string>
+    <string name="stats_wps_value">%1$s words/s</string>
+    <string name="stats_speed_fast">Fast</string>
+    <string name="stats_speed_ok">OK</string>
+    <string name="stats_speed_slow">Slow</string>
+
+    <string name="stats_device_title">This phone</string>
+    <string name="stats_device_takeaway">What the models run on</string>
+    <string name="stats_device_phone">Phone</string>
+    <string name="stats_device_chip">Chip</string>
+    <string name="stats_device_cores">CPU cores</string>
+    <string name="stats_device_ram">Memory</string>
+    <string name="stats_ram_value">%1$d GB (%2$d MB free)</string>
+    <string name="stats_device_abi">Architecture</string>
+    <string name="stats_device_android">Android</string>
+    <string name="stats_device_models">Models on phone</string>
+    <string name="stats_device_free">Free storage</string>
+    <string name="stats_device_chat">Chat model</string>
+    <string name="stats_device_stt">Speech recognition</string>
+    <string name="stats_none">None yet</string>
+
+    <string name="stats_reset">Reset stats</string>
+    <string name="stats_reset_title">Reset all stats?</string>
+    <string name="stats_reset_body">This deletes your saved practice history from this phone. Your streak in Home and your settings stay. This cannot be undone.</string>
+    <string name="stats_reset_confirm">Reset</string>
+    <string name="stats_cancel">Cancel</string>
+
+    <string name="history_title">Past conversations</string>
+    <string name="history_back">Back</string>
+    <string name="history_empty">Your conversations will appear here after your first scenario or call.</string>
+    <string name="history_delete">Delete</string>
+    <string name="history_delete_title">Delete this conversation?</string>
+    <string name="history_delete_body">It is removed from this phone and from your stats. This cannot be undone.</string>
+    <string name="history_partner">Partner</string>
+    <string name="history_you">You</string>
+    <string name="history_pace">words / min</string>
+    <string name="history_words">words</string>
+    <string name="history_fillers">fillers</string>
+    <string name="history_open">Past conversations</string>
+    <string name="history_open_body">Read again what you and your partner said</string>
+</resources>

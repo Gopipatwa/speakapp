@@ -1,0 +1,15 @@
+.gradle/
+build/
+/local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+*.keystore
+*.jks
+/third_party/maven/
+__pycache__/
+.venv/
+.venv-audio/
+build-log.txt
+/env.ps1.local

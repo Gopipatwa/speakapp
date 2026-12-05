@@ -1,0 +1,846 @@
+﻿> Task :build-logic:convention:checkKotlinCompilerVersion
+> Task :build-logic:convention:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :build-logic:convention:generateExternalPluginSpecBuilders UP-TO-DATE
+> Task :build-logic:convention:extractPrecompiledScriptPluginPlugins UP-TO-DATE
+> Task :build-logic:convention:compilePluginsBlocks UP-TO-DATE
+> Task :build-logic:convention:generatePrecompiledScriptPluginAccessors UP-TO-DATE
+> Task :build-logic:convention:generateScriptPluginAdapters UP-TO-DATE
+> Task :build-logic:convention:compileKotlin UP-TO-DATE
+> Task :build-logic:convention:compileJava NO-SOURCE
+> Task :build-logic:convention:pluginDescriptors UP-TO-DATE
+> Task :build-logic:convention:processResources UP-TO-DATE
+> Task :build-logic:convention:classes UP-TO-DATE
+> Task :build-logic:convention:jar UP-TO-DATE
+> Task :core:llm:preBuild UP-TO-DATE
+> Task :data:settings:preBuild UP-TO-DATE
+> Task :core:permissions:preBuild UP-TO-DATE
+> Task :core:stt:preBuild UP-TO-DATE
+> Task :feature:feedback:preBuild UP-TO-DATE
+> Task :app:preBuild UP-TO-DATE
+> Task :data:scenarios:preBuild UP-TO-DATE
+> Task :core:tts:preBuild UP-TO-DATE
+> Task :data:models:preBuild UP-TO-DATE
+> Task :core:llm:preReleaseBuild UP-TO-DATE
+> Task :core:stt:preReleaseBuild UP-TO-DATE
+> Task :core:design:preBuild UP-TO-DATE
+> Task :core:audio:preBuild UP-TO-DATE
+> Task :data:models:preReleaseBuild UP-TO-DATE
+> Task :core:permissions:preReleaseBuild UP-TO-DATE
+> Task :core:model:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :core:audio:preReleaseBuild UP-TO-DATE
+> Task :data:scenarios:preReleaseBuild UP-TO-DATE
+> Task :core:tts:preReleaseBuild UP-TO-DATE
+> Task :core:design:preReleaseBuild UP-TO-DATE
+> Task :data:settings:preReleaseBuild UP-TO-DATE
+> Task :feature:feedback:preReleaseBuild UP-TO-DATE
+> Task :app:mergeReleaseJniLibFolders
+> Task :core:design:mergeReleaseJniLibFolders
+> Task :data:settings:mergeReleaseJniLibFolders
+> Task :feature:home:preBuild UP-TO-DATE
+> Task :feature:home:preReleaseBuild UP-TO-DATE
+> Task :core:audio:mergeReleaseJniLibFolders
+> Task :core:permissions:mergeReleaseJniLibFolders
+> Task :core:llm:mergeReleaseJniLibFolders
+> Task :core:tts:mergeReleaseJniLibFolders
+> Task :data:models:mergeReleaseJniLibFolders
+> Task :core:model:compileKotlin UP-TO-DATE
+> Task :data:scenarios:mergeReleaseJniLibFolders
+> Task :feature:feedback:mergeReleaseJniLibFolders
+> Task :data:settings:mergeReleaseNativeLibs NO-SOURCE
+> Task :core:stt:mergeReleaseJniLibFolders
+> Task :core:llm:mergeReleaseNativeLibs NO-SOURCE
+> Task :core:model:compileJava NO-SOURCE
+> Task :core:design:mergeReleaseNativeLibs NO-SOURCE
+> Task :core:permissions:mergeReleaseNativeLibs NO-SOURCE
+> Task :core:model:processResources NO-SOURCE
+> Task :core:model:classes UP-TO-DATE
+> Task :data:models:mergeReleaseNativeLibs NO-SOURCE
+> Task :core:audio:mergeReleaseNativeLibs NO-SOURCE
+> Task :feature:feedback:mergeReleaseNativeLibs NO-SOURCE
+> Task :core:tts:mergeReleaseNativeLibs NO-SOURCE
+> Task :core:stt:mergeReleaseNativeLibs NO-SOURCE
+> Task :data:scenarios:mergeReleaseNativeLibs NO-SOURCE
+> Task :core:model:jar UP-TO-DATE
+> Task :feature:live:preBuild UP-TO-DATE
+> Task :feature:live:preReleaseBuild UP-TO-DATE
+> Task :data:settings:copyReleaseJniLibsProjectOnly
+> Task :core:design:copyReleaseJniLibsProjectOnly
+> Task :feature:models:preBuild UP-TO-DATE
+> Task :feature:onboarding:preBuild UP-TO-DATE
+> Task :feature:onboarding:preReleaseBuild UP-TO-DATE
+> Task :feature:models:preReleaseBuild UP-TO-DATE
+> Task :core:llm:copyReleaseJniLibsProjectOnly
+> Task :feature:scripted:preBuild UP-TO-DATE
+> Task :feature:scripted:preReleaseBuild UP-TO-DATE
+> Task :core:permissions:copyReleaseJniLibsProjectOnly
+> Task :feature:settings:preBuild UP-TO-DATE
+> Task :data:models:copyReleaseJniLibsProjectOnly
+> Task :feature:settings:preReleaseBuild UP-TO-DATE
+> Task :feature:stats:preBuild UP-TO-DATE
+> Task :feature:stats:preReleaseBuild UP-TO-DATE
+> Task :feature:home:mergeReleaseJniLibFolders
+> Task :feature:feedback:copyReleaseJniLibsProjectOnly
+> Task :feature:home:mergeReleaseNativeLibs NO-SOURCE
+> Task :core:audio:copyReleaseJniLibsProjectOnly
+> Task :data:scenarios:copyReleaseJniLibsProjectOnly
+> Task :core:tts:copyReleaseJniLibsProjectOnly
+> Task :core:stt:copyReleaseJniLibsProjectOnly
+> Task :feature:live:mergeReleaseJniLibFolders
+> Task :feature:models:mergeReleaseJniLibFolders
+> Task :feature:onboarding:mergeReleaseJniLibFolders
+> Task :feature:scripted:mergeReleaseJniLibFolders
+> Task :feature:scripted:mergeReleaseNativeLibs NO-SOURCE
+> Task :feature:live:mergeReleaseNativeLibs NO-SOURCE
+> Task :feature:onboarding:mergeReleaseNativeLibs NO-SOURCE
+> Task :feature:models:mergeReleaseNativeLibs NO-SOURCE
+> Task :feature:settings:mergeReleaseJniLibFolders
+> Task :feature:stats:mergeReleaseJniLibFolders
+> Task :feature:home:copyReleaseJniLibsProjectOnly
+> Task :feature:models:copyReleaseJniLibsProjectOnly
+> Task :feature:scripted:copyReleaseJniLibsProjectOnly
+> Task :feature:settings:mergeReleaseNativeLibs NO-SOURCE
+> Task :core:tts:generateReleaseResources FROM-CACHE
+> Task :feature:stats:mergeReleaseNativeLibs NO-SOURCE
+> Task :feature:onboarding:copyReleaseJniLibsProjectOnly
+> Task :feature:live:copyReleaseJniLibsProjectOnly
+> Task :data:models:generateReleaseResources FROM-CACHE
+> Task :data:settings:generateReleaseResources FROM-CACHE
+> Task :data:scenarios:generateReleaseResources FROM-CACHE
+> Task :core:audio:generateReleaseResources FROM-CACHE
+> Task :feature:settings:copyReleaseJniLibsProjectOnly
+> Task :core:permissions:generateReleaseResources FROM-CACHE
+> Task :feature:stats:copyReleaseJniLibsProjectOnly
+> Task :core:stt:generateReleaseResources FROM-CACHE
+> Task :core:design:generateReleaseResources FROM-CACHE
+> Task :feature:onboarding:generateReleaseResources FROM-CACHE
+> Task :feature:home:generateReleaseResources FROM-CACHE
+> Task :feature:onboarding:processReleaseNavigationResources FROM-CACHE
+> Task :feature:home:processReleaseNavigationResources FROM-CACHE
+> Task :feature:scripted:generateReleaseResources FROM-CACHE
+> Task :feature:scripted:processReleaseNavigationResources FROM-CACHE
+> Task :feature:onboarding:javaPreCompileRelease FROM-CACHE
+> Task :core:tts:packageReleaseResources
+> Task :feature:scripted:javaPreCompileRelease FROM-CACHE
+> Task :feature:home:javaPreCompileRelease FROM-CACHE
+> Task :data:scenarios:packageReleaseResources
+> Task :core:llm:generateReleaseResources FROM-CACHE
+> Task :core:tts:processReleaseNavigationResources FROM-CACHE
+> Task :data:scenarios:processReleaseNavigationResources FROM-CACHE
+> Task :data:settings:packageReleaseResources
+> Task :core:stt:packageReleaseResources
+> Task :core:llm:processReleaseNavigationResources FROM-CACHE
+> Task :data:settings:processReleaseNavigationResources FROM-CACHE
+> Task :data:models:packageReleaseResources
+> Task :data:scenarios:parseReleaseLocalResources FROM-CACHE
+> Task :core:stt:processReleaseNavigationResources FROM-CACHE
+> Task :core:tts:parseReleaseLocalResources FROM-CACHE
+> Task :data:models:processReleaseNavigationResources FROM-CACHE
+> Task :core:stt:parseReleaseLocalResources FROM-CACHE
+> Task :data:settings:parseReleaseLocalResources FROM-CACHE
+> Task :core:audio:packageReleaseResources
+> Task :data:scenarios:generateReleaseRFile FROM-CACHE
+> Task :core:tts:generateReleaseRFile FROM-CACHE
+> Task :data:models:parseReleaseLocalResources FROM-CACHE
+> Task :data:settings:generateReleaseRFile FROM-CACHE
+> Task :core:audio:processReleaseNavigationResources FROM-CACHE
+> Task :core:audio:parseReleaseLocalResources FROM-CACHE
+> Task :feature:onboarding:packageReleaseResources
+> Task :core:stt:generateReleaseRFile FROM-CACHE
+> Task :core:tts:javaPreCompileRelease FROM-CACHE
+> Task :core:permissions:packageReleaseResources
+> Task :feature:onboarding:parseReleaseLocalResources FROM-CACHE
+> Task :core:permissions:processReleaseNavigationResources FROM-CACHE
+> Task :feature:home:packageReleaseResources
+> Task :core:stt:javaPreCompileRelease FROM-CACHE
+> Task :feature:scripted:packageReleaseResources
+> Task :data:models:generateReleaseRFile FROM-CACHE
+> Task :core:audio:generateReleaseRFile FROM-CACHE
+> Task :feature:live:generateReleaseResources FROM-CACHE
+> Task :feature:home:parseReleaseLocalResources FROM-CACHE
+> Task :core:permissions:parseReleaseLocalResources FROM-CACHE
+> Task :feature:scripted:parseReleaseLocalResources FROM-CACHE
+> Task :feature:onboarding:generateReleaseRFile FROM-CACHE
+> Task :core:llm:packageReleaseResources
+> Task :data:settings:kspReleaseKotlin FROM-CACHE
+> Task :data:scenarios:javaPreCompileRelease FROM-CACHE
+> Task :feature:models:generateReleaseResources FROM-CACHE
+> Task :core:llm:parseReleaseLocalResources FROM-CACHE
+> Task :feature:home:generateReleaseRFile FROM-CACHE
+> Task :feature:scripted:generateReleaseRFile FROM-CACHE
+> Task :core:permissions:generateReleaseRFile FROM-CACHE
+> Task :feature:settings:generateReleaseResources FROM-CACHE
+> Task :data:models:kspReleaseKotlin FROM-CACHE
+> Task :core:audio:kspReleaseKotlin FROM-CACHE
+> Task :core:llm:generateReleaseRFile FROM-CACHE
+> Task :feature:live:packageReleaseResources
+> Task :core:permissions:javaPreCompileRelease FROM-CACHE
+> Task :core:llm:javaPreCompileRelease FROM-CACHE
+> Task :feature:feedback:generateReleaseResources FROM-CACHE
+> Task :feature:stats:generateReleaseResources FROM-CACHE
+> Task :feature:models:packageReleaseResources
+> Task :feature:models:processReleaseNavigationResources FROM-CACHE
+> Task :feature:settings:packageReleaseResources
+> Task :core:llm:prepareReleaseArtProfile
+> Task :data:settings:javaPreCompileRelease FROM-CACHE
+> Task :feature:models:parseReleaseLocalResources FROM-CACHE
+> Task :feature:settings:processReleaseNavigationResources FROM-CACHE
+> Task :core:permissions:prepareReleaseArtProfile
+> Task :core:stt:prepareReleaseArtProfile
+> Task :feature:settings:parseReleaseLocalResources FROM-CACHE
+> Task :feature:models:generateReleaseRFile FROM-CACHE
+> Task :feature:feedback:packageReleaseResources
+> Task :data:models:javaPreCompileRelease FROM-CACHE
+> Task :feature:models:javaPreCompileRelease FROM-CACHE
+> Task :feature:feedback:processReleaseNavigationResources FROM-CACHE
+> Task :core:tts:prepareReleaseArtProfile
+> Task :core:audio:javaPreCompileRelease FROM-CACHE
+> Task :data:models:prepareReleaseArtProfile
+> Task :data:scenarios:prepareReleaseArtProfile
+> Task :feature:feedback:parseReleaseLocalResources FROM-CACHE
+> Task :data:settings:prepareReleaseArtProfile
+> Task :feature:settings:generateReleaseRFile FROM-CACHE
+> Task :core:audio:prepareReleaseArtProfile
+> Task :feature:stats:packageReleaseResources
+> Task :feature:home:prepareReleaseArtProfile
+> Task :feature:settings:javaPreCompileRelease FROM-CACHE
+> Task :feature:models:prepareReleaseArtProfile
+> Task :feature:onboarding:prepareReleaseArtProfile
+> Task :feature:settings:prepareReleaseArtProfile
+> Task :feature:scripted:prepareReleaseArtProfile
+> Task :feature:feedback:generateReleaseRFile FROM-CACHE
+> Task :core:permissions:writeReleaseAarMetadata
+> Task :core:llm:writeReleaseAarMetadata
+> Task :core:audio:writeReleaseAarMetadata
+> Task :feature:stats:processReleaseNavigationResources FROM-CACHE
+> Task :core:tts:writeReleaseAarMetadata
+> Task :data:models:writeReleaseAarMetadata
+> Task :core:stt:writeReleaseAarMetadata
+> Task :feature:feedback:javaPreCompileRelease FROM-CACHE
+> Task :feature:feedback:prepareReleaseArtProfile
+> Task :data:settings:writeReleaseAarMetadata
+> Task :data:scenarios:writeReleaseAarMetadata
+> Task :feature:home:writeReleaseAarMetadata
+> Task :feature:feedback:writeReleaseAarMetadata
+> Task :feature:onboarding:writeReleaseAarMetadata
+> Task :feature:scripted:writeReleaseAarMetadata
+> Task :feature:models:writeReleaseAarMetadata
+> Task :feature:stats:parseReleaseLocalResources FROM-CACHE
+> Task :core:permissions:extractDeepLinksRelease FROM-CACHE
+> Task :core:llm:extractDeepLinksRelease FROM-CACHE
+> Task :feature:settings:writeReleaseAarMetadata
+> Task :core:stt:extractDeepLinksRelease FROM-CACHE
+> Task :core:permissions:processReleaseManifest FROM-CACHE
+> Task :core:tts:extractDeepLinksRelease FROM-CACHE
+> Task :core:audio:extractDeepLinksRelease FROM-CACHE
+> Task :feature:stats:generateReleaseRFile FROM-CACHE
+> Task :core:llm:processReleaseManifest FROM-CACHE
+> Task :feature:live:processReleaseNavigationResources FROM-CACHE
+> Task :core:stt:processReleaseManifest FROM-CACHE
+> Task :feature:stats:javaPreCompileRelease FROM-CACHE
+> Task :data:models:extractDeepLinksRelease FROM-CACHE
+> Task :feature:stats:prepareReleaseArtProfile
+> Task :feature:stats:writeReleaseAarMetadata
+> Task :core:tts:processReleaseManifest FROM-CACHE
+> Task :core:audio:processReleaseManifest FROM-CACHE
+> Task :core:design:packageReleaseResources
+> Task :data:scenarios:extractDeepLinksRelease FROM-CACHE
+> Task :data:settings:extractDeepLinksRelease FROM-CACHE
+> Task :feature:feedback:extractDeepLinksRelease FROM-CACHE
+> Task :feature:live:parseReleaseLocalResources FROM-CACHE
+> Task :core:design:processReleaseNavigationResources FROM-CACHE
+> Task :data:settings:processReleaseManifest FROM-CACHE
+> Task :data:models:processReleaseManifest FROM-CACHE
+> Task :data:scenarios:processReleaseManifest FROM-CACHE
+> Task :app:generateReleaseResources FROM-CACHE
+> Task :feature:feedback:processReleaseManifest FROM-CACHE
+> Task :feature:home:extractDeepLinksRelease FROM-CACHE
+> Task :feature:models:extractDeepLinksRelease FROM-CACHE
+> Task :feature:onboarding:extractDeepLinksRelease FROM-CACHE
+> Task :core:design:parseReleaseLocalResources FROM-CACHE
+> Task :app:checkReleaseDuplicateClasses
+> Task :feature:live:generateReleaseRFile FROM-CACHE
+> Task :feature:scripted:extractDeepLinksRelease FROM-CACHE
+> Task :feature:onboarding:processReleaseManifest FROM-CACHE
+> Task :feature:live:javaPreCompileRelease FROM-CACHE
+> Task :core:design:generateReleaseRFile FROM-CACHE
+> Task :feature:live:prepareReleaseArtProfile
+> Task :feature:settings:extractDeepLinksRelease FROM-CACHE
+> Task :feature:home:processReleaseManifest FROM-CACHE
+> Task :feature:models:processReleaseManifest FROM-CACHE
+> Task :feature:live:writeReleaseAarMetadata
+> Task :feature:live:extractDeepLinksRelease FROM-CACHE
+> Task :core:audio:mapReleaseSourceSetPaths
+> Task :feature:scripted:processReleaseManifest FROM-CACHE
+> Task :feature:stats:extractDeepLinksRelease FROM-CACHE
+> Task :feature:settings:processReleaseManifest FROM-CACHE
+> Task :core:llm:mapReleaseSourceSetPaths
+> Task :feature:live:processReleaseManifest FROM-CACHE
+> Task :core:permissions:mapReleaseSourceSetPaths
+> Task :core:audio:compileReleaseLibraryResources
+> Task :feature:stats:processReleaseManifest FROM-CACHE
+> Task :core:stt:mapReleaseSourceSetPaths
+> Task :core:llm:compileReleaseLibraryResources FROM-CACHE
+> Task :app:packageReleaseResources
+> Task :data:models:mapReleaseSourceSetPaths
+> Task :core:tts:mapReleaseSourceSetPaths
+> Task :core:stt:compileReleaseLibraryResources FROM-CACHE
+> Task :core:permissions:compileReleaseLibraryResources
+> Task :data:models:compileReleaseLibraryResources FROM-CACHE
+> Task :core:tts:compileReleaseLibraryResources FROM-CACHE
+> Task :data:scenarios:mapReleaseSourceSetPaths
+> Task :data:settings:mapReleaseSourceSetPaths
+> Task :feature:feedback:mapReleaseSourceSetPaths
+> Task :data:scenarios:compileReleaseLibraryResources FROM-CACHE
+> Task :app:processReleaseNavigationResources FROM-CACHE
+> Task :data:settings:compileReleaseLibraryResources FROM-CACHE
+> Task :feature:home:mapReleaseSourceSetPaths
+> Task :feature:models:mapReleaseSourceSetPaths
+> Task :app:parseReleaseLocalResources FROM-CACHE
+> Task :feature:onboarding:mapReleaseSourceSetPaths
+> Task :feature:feedback:compileReleaseLibraryResources
+> Task :feature:live:mapReleaseSourceSetPaths
+> Task :feature:home:compileReleaseLibraryResources
+> Task :feature:scripted:mapReleaseSourceSetPaths
+> Task :feature:onboarding:compileReleaseLibraryResources
+> Task :app:generateReleaseRFile FROM-CACHE
+> Task :feature:models:compileReleaseLibraryResources
+> Task :feature:live:compileReleaseLibraryResources
+> Task :core:audio:generateReleaseAssets UP-TO-DATE
+> Task :core:design:javaPreCompileRelease FROM-CACHE
+> Task :app:javaPreCompileRelease FROM-CACHE
+> Task :feature:settings:mapReleaseSourceSetPaths
+> Task :core:audio:mergeReleaseAssets
+> Task :core:llm:generateReleaseAssets UP-TO-DATE
+> Task :feature:scripted:compileReleaseLibraryResources
+> Task :core:permissions:generateReleaseAssets UP-TO-DATE
+> Task :core:design:prepareReleaseArtProfile
+> Task :feature:stats:mapReleaseSourceSetPaths
+> Task :app:mapReleaseSourceSetPaths
+> Task :core:llm:mergeReleaseAssets
+> Task :core:stt:generateReleaseAssets UP-TO-DATE
+> Task :core:permissions:mergeReleaseAssets
+> Task :core:design:writeReleaseAarMetadata
+> Task :core:tts:generateReleaseAssets UP-TO-DATE
+> Task :feature:settings:compileReleaseLibraryResources
+> Task :data:models:generateReleaseAssets UP-TO-DATE
+> Task :core:stt:mergeReleaseAssets
+> Task :data:scenarios:generateReleaseAssets UP-TO-DATE
+> Task :core:design:extractDeepLinksRelease FROM-CACHE
+> Task :core:design:processReleaseManifest FROM-CACHE
+> Task :core:design:mapReleaseSourceSetPaths
+> Task :feature:stats:compileReleaseLibraryResources
+> Task :core:design:generateReleaseAssets UP-TO-DATE
+> Task :data:models:mergeReleaseAssets
+> Task :data:settings:generateReleaseAssets UP-TO-DATE
+> Task :data:scenarios:mergeReleaseAssets
+> Task :core:tts:mergeReleaseAssets
+> Task :feature:feedback:generateReleaseAssets UP-TO-DATE
+> Task :feature:home:generateReleaseAssets UP-TO-DATE
+> Task :data:settings:mergeReleaseAssets
+> Task :feature:live:generateReleaseAssets UP-TO-DATE
+> Task :core:design:mergeReleaseAssets
+> Task :feature:live:mergeReleaseAssets
+> Task :feature:home:mergeReleaseAssets
+> Task :feature:feedback:mergeReleaseAssets
+> Task :feature:models:generateReleaseAssets UP-TO-DATE
+> Task :feature:onboarding:generateReleaseAssets UP-TO-DATE
+> Task :feature:scripted:generateReleaseAssets UP-TO-DATE
+> Task :feature:onboarding:mergeReleaseAssets
+> Task :app:mergeReleaseArtProfile
+> Task :feature:scripted:mergeReleaseAssets
+> Task :feature:settings:generateReleaseAssets UP-TO-DATE
+> Task :feature:stats:generateReleaseAssets UP-TO-DATE
+> Task :feature:models:mergeReleaseAssets
+> Task :feature:stats:mergeReleaseAssets
+> Task :feature:settings:mergeReleaseAssets
+> Task :app:compileReleaseNavigationResources FROM-CACHE
+> Task :app:checkReleaseAarMetadata
+> Task :core:audio:extractProguardFiles
+> Task :core:design:extractProguardFiles
+> Task :core:llm:extractProguardFiles
+> Task :core:design:prepareLintJarForPublish
+> Task :core:audio:prepareLintJarForPublish
+> Task :core:llm:prepareLintJarForPublish
+> Task :data:models:extractProguardFiles
+> Task :core:stt:extractProguardFiles
+> Task :data:settings:extractProguardFiles
+> Task :core:permissions:extractProguardFiles
+> Task :data:settings:prepareLintJarForPublish
+> Task :data:models:prepareLintJarForPublish
+> Task :core:stt:prepareLintJarForPublish
+> Task :data:scenarios:extractProguardFiles
+> Task :core:permissions:prepareLintJarForPublish
+> Task :feature:feedback:extractProguardFiles
+> Task :data:scenarios:prepareLintJarForPublish
+> Task :core:tts:extractProguardFiles
+> Task :core:tts:prepareLintJarForPublish
+> Task :feature:home:extractProguardFiles
+> Task :feature:feedback:prepareLintJarForPublish
+> Task :feature:home:prepareLintJarForPublish
+> Task :feature:live:extractProguardFiles
+> Task :feature:models:extractProguardFiles
+> Task :feature:scripted:extractProguardFiles
+> Task :feature:models:prepareLintJarForPublish
+> Task :feature:live:prepareLintJarForPublish
+> Task :feature:scripted:prepareLintJarForPublish
+> Task :feature:settings:extractProguardFiles
+> Task :feature:settings:prepareLintJarForPublish
+> Task :feature:onboarding:extractProguardFiles
+> Task :feature:stats:extractProguardFiles
+> Task :feature:onboarding:prepareLintJarForPublish
+> Task :feature:stats:prepareLintJarForPublish
+> Task :feature:scripted:extractDeepLinksForAarRelease
+> Task :feature:scripted:checkReleaseAarMetadata
+> Task :feature:home:checkReleaseAarMetadata
+> Task :feature:home:extractDeepLinksForAarRelease FROM-CACHE
+> Task :feature:onboarding:extractDeepLinksForAarRelease FROM-CACHE
+> Task :feature:onboarding:checkReleaseAarMetadata
+> Task :feature:settings:checkReleaseAarMetadata
+> Task :feature:live:extractDeepLinksForAarRelease FROM-CACHE
+> Task :feature:settings:extractDeepLinksForAarRelease FROM-CACHE
+> Task :feature:feedback:checkReleaseAarMetadata
+> Task :feature:feedback:extractDeepLinksForAarRelease FROM-CACHE
+> Task :feature:live:checkReleaseAarMetadata
+> Task :core:design:compileReleaseLibraryResources
+> Task :feature:stats:extractDeepLinksForAarRelease FROM-CACHE
+> Task :core:tts:checkReleaseAarMetadata
+> Task :core:stt:checkReleaseAarMetadata
+> Task :core:stt:extractDeepLinksForAarRelease FROM-CACHE
+> Task :feature:stats:checkReleaseAarMetadata
+> Task :core:tts:extractDeepLinksForAarRelease FROM-CACHE
+> Task :data:settings:checkReleaseAarMetadata
+> Task :feature:models:extractDeepLinksForAarRelease FROM-CACHE
+> Task :data:settings:extractDeepLinksForAarRelease FROM-CACHE
+> Task :feature:models:checkReleaseAarMetadata
+> Task :data:scenarios:checkReleaseAarMetadata
+> Task :data:models:checkReleaseAarMetadata
+> Task :data:models:extractDeepLinksForAarRelease FROM-CACHE
+> Task :data:scenarios:extractDeepLinksForAarRelease FROM-CACHE
+
+> Task :data:settings:compileReleaseKotlin
+w: Opt-in requirement marker 'androidx.compose.material3.ExperimentalMaterial3Api' is unresolved. Make sure it's present in the module dependencies.
+w: Opt-in requirement marker 'androidx.compose.material3.ExperimentalMaterial3ExpressiveApi' is unresolved. Make sure it's present in the module dependencies.
+w: Opt-in requirement marker 'androidx.compose.animation.ExperimentalSharedTransitionApi' is unresolved. Make sure it's present in the module dependencies.
+
+> Task :core:llm:checkReleaseAarMetadata
+> Task :core:llm:extractDeepLinksForAarRelease FROM-CACHE
+
+> Task :core:audio:compileReleaseKotlin
+w: Opt-in requirement marker 'androidx.compose.material3.ExperimentalMaterial3Api' is unresolved. Make sure it's present in the module dependencies.
+w: Opt-in requirement marker 'androidx.compose.material3.ExperimentalMaterial3ExpressiveApi' is unresolved. Make sure it's present in the module dependencies.
+w: Opt-in requirement marker 'androidx.compose.animation.ExperimentalSharedTransitionApi' is unresolved. Make sure it's present in the module dependencies.
+w: file:///D:/speakapp/core/audio/src/main/kotlin/com/speakpractice/core/audio/AudioPlayback.kt:91:13 Unused return value of 'runCatching'.
+w: file:///D:/speakapp/core/audio/src/main/kotlin/com/speakpractice/core/audio/AudioPlayback.kt:103:9 Unused return value of 'runCatching'.
+w: file:///D:/speakapp/core/audio/src/main/kotlin/com/speakpractice/core/audio/AudioPlayback.kt:104:9 Unused return value of 'runCatching'.
+
+> Task :core:audio:checkReleaseAarMetadata
+> Task :core:audio:extractDeepLinksForAarRelease FROM-CACHE
+
+> Task :data:models:compileReleaseKotlin
+w: Opt-in requirement marker 'androidx.compose.material3.ExperimentalMaterial3Api' is unresolved. Make sure it's present in the module dependencies.
+w: Opt-in requirement marker 'androidx.compose.material3.ExperimentalMaterial3ExpressiveApi' is unresolved. Make sure it's present in the module dependencies.
+w: Opt-in requirement marker 'androidx.compose.animation.ExperimentalSharedTransitionApi' is unresolved. Make sure it's present in the module dependencies.
+
+> Task :data:scenarios:kspReleaseKotlin
+> Task :app:mergeReleaseNativeLibs
+> Task :core:design:checkReleaseAarMetadata
+> Task :core:design:extractDeepLinksForAarRelease FROM-CACHE
+> Task :core:permissions:checkReleaseAarMetadata
+> Task :core:permissions:extractDeepLinksForAarRelease FROM-CACHE
+> Task :app:createReleaseCompatibleScreenManifests
+
+> Task :data:scenarios:compileReleaseKotlin
+w: Opt-in requirement marker 'androidx.compose.material3.ExperimentalMaterial3Api' is unresolved. Make sure it's present in the module dependencies.
+w: Opt-in requirement marker 'androidx.compose.material3.ExperimentalMaterial3ExpressiveApi' is unresolved. Make sure it's present in the module dependencies.
+w: Opt-in requirement marker 'androidx.compose.animation.ExperimentalSharedTransitionApi' is unresolved. Make sure it's present in the module dependencies.
+
+> Task :core:llm:writeReleaseLintModelMetadata
+> Task :app:extractDeepLinksRelease FROM-CACHE
+> Task :core:permissions:writeReleaseLintModelMetadata
+> Task :core:stt:writeReleaseLintModelMetadata
+> Task :core:tts:writeReleaseLintModelMetadata
+> Task :feature:feedback:writeReleaseLintModelMetadata
+> Task :feature:home:writeReleaseLintModelMetadata
+> Task :feature:live:writeReleaseLintModelMetadata
+> Task :feature:models:writeReleaseLintModelMetadata
+> Task :feature:onboarding:writeReleaseLintModelMetadata
+> Task :feature:scripted:writeReleaseLintModelMetadata
+> Task :feature:settings:writeReleaseLintModelMetadata
+> Task :feature:stats:writeReleaseLintModelMetadata
+> Task :core:design:compileReleaseKotlin
+> Task :app:processReleaseMainManifest
+> Task :app:processReleaseManifest
+> Task :app:extractProguardFiles
+> Task :app:mergeReleaseStartupProfile
+> Task :app:generateReleaseAssets UP-TO-DATE
+> Task :app:mergeReleaseAssets
+> Task :app:extractReleaseVersionControlInfo
+> Task :app:compressReleaseAssets
+> Task :app:collectReleaseDependencies
+
+> Task :app:stripReleaseDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libLiteRt.so, libLiteRtClGlAccelerator.so, libandroidx.graphics.path.so, libdatastore_shared_counter.so, liblitert_jni.so, liblitertlm_jni.so, libonnxruntime.so, libsherpa-onnx-c-api.so, libsherpa-onnx-cxx-api.so, libsherpa-onnx-jni.so. Run with --info option to learn more.
+
+> Task :app:sdkReleaseDependencyData
+> Task :app:writeReleaseAppMetadata
+> Task :app:extractReleaseNativeSymbolTables
+> Task :app:writeReleaseSigningConfigVersions
+> Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
+> Task :app:processReleaseManifestForPackage
+> Task :app:mergeReleaseResources
+> Task :app:processReleaseResources
+> Task :core:design:extractReleaseAnnotations
+> Task :data:scenarios:extractReleaseAnnotations
+> Task :core:audio:extractReleaseAnnotations
+> Task :data:settings:extractReleaseAnnotations
+> Task :data:models:extractReleaseAnnotations
+> Task :core:design:compileReleaseJavaWithJavac NO-SOURCE
+> Task :core:design:mergeReleaseGeneratedProguardFiles
+> Task :core:design:exportReleaseConsumerProguardFiles
+> Task :core:audio:compileReleaseJavaWithJavac FROM-CACHE
+> Task :data:settings:compileReleaseJavaWithJavac FROM-CACHE
+> Task :core:design:bundleLibRuntimeToJarRelease
+> Task :core:design:bundleLibCompileToJarRelease
+> Task :data:scenarios:compileReleaseJavaWithJavac FROM-CACHE
+> Task :data:models:compileReleaseJavaWithJavac FROM-CACHE
+> Task :core:design:compressReleaseJavaRes FROM-CACHE
+> Task :data:settings:transformReleaseClassesWithAsm FROM-CACHE
+> Task :core:audio:transformReleaseClassesWithAsm FROM-CACHE
+> Task :data:scenarios:transformReleaseClassesWithAsm FROM-CACHE
+> Task :data:settings:mergeReleaseGeneratedProguardFiles
+> Task :core:audio:mergeReleaseGeneratedProguardFiles
+> Task :data:models:transformReleaseClassesWithAsm FROM-CACHE
+> Task :core:design:createFullJarRelease
+> Task :data:settings:exportReleaseConsumerProguardFiles
+> Task :core:audio:exportReleaseConsumerProguardFiles
+> Task :data:scenarios:mergeReleaseGeneratedProguardFiles
+> Task :data:settings:compressReleaseJavaRes FROM-CACHE
+> Task :data:scenarios:exportReleaseConsumerProguardFiles
+> Task :data:models:mergeReleaseGeneratedProguardFiles
+> Task :core:audio:compressReleaseJavaRes FROM-CACHE
+> Task :data:models:exportReleaseConsumerProguardFiles
+> Task :data:models:compressReleaseJavaRes FROM-CACHE
+> Task :data:scenarios:compressReleaseJavaRes FROM-CACHE
+> Task :core:audio:bundleLibCompileToJarRelease
+> Task :core:audio:bundleLibRuntimeToJarRelease
+> Task :data:scenarios:bundleLibRuntimeToJarRelease
+> Task :data:scenarios:bundleLibCompileToJarRelease
+> Task :data:settings:bundleLibRuntimeToJarRelease
+> Task :data:settings:bundleLibCompileToJarRelease
+> Task :core:permissions:extractReleaseAnnotations
+> Task :data:models:bundleLibRuntimeToJarRelease
+> Task :data:models:bundleLibCompileToJarRelease
+> Task :core:permissions:compileReleaseKotlin
+> Task :core:permissions:compileReleaseJavaWithJavac NO-SOURCE
+> Task :core:permissions:mergeReleaseGeneratedProguardFiles
+> Task :core:permissions:exportReleaseConsumerProguardFiles
+> Task :core:permissions:bundleLibCompileToJarRelease
+> Task :core:permissions:compressReleaseJavaRes FROM-CACHE
+> Task :core:permissions:mergeReleaseConsumerProguardFiles
+> Task :core:permissions:mergeReleaseJavaResource
+> Task :core:permissions:bundleLibRuntimeToJarRelease
+> Task :core:permissions:syncReleaseLibJars
+> Task :core:permissions:createFullJarRelease
+> Task :data:settings:generateReleaseLintModel
+> Task :data:scenarios:generateReleaseLintModel
+> Task :data:models:generateReleaseLintModel
+> Task :core:permissions:bundleReleaseLocalLintAar
+> Task :core:llm:kspReleaseKotlin FROM-CACHE
+> Task :data:models:createFullJarRelease
+> Task :data:models:mergeReleaseConsumerProguardFiles
+> Task :data:settings:createFullJarRelease
+> Task :data:models:mergeReleaseJavaResource
+> Task :data:settings:mergeReleaseConsumerProguardFiles
+> Task :data:settings:mergeReleaseJavaResource
+> Task :data:models:syncReleaseLibJars
+> Task :data:scenarios:createFullJarRelease
+> Task :data:models:bundleReleaseLocalLintAar
+> Task :core:llm:extractReleaseAnnotations
+> Task :data:scenarios:mergeReleaseConsumerProguardFiles
+> Task :data:scenarios:mergeReleaseJavaResource
+> Task :data:models:writeReleaseLintModelMetadata
+> Task :data:scenarios:syncReleaseLibJars
+> Task :data:scenarios:bundleReleaseLocalLintAar
+> Task :data:models:generateReleaseLintVitalModel
+> Task :data:settings:syncReleaseLibJars
+> Task :data:scenarios:writeReleaseLintModelMetadata
+> Task :data:settings:bundleReleaseLocalLintAar
+> Task :data:scenarios:generateReleaseLintVitalModel
+> Task :core:audio:generateReleaseLintModel
+> Task :core:tts:kspReleaseKotlin FROM-CACHE
+> Task :data:settings:writeReleaseLintModelMetadata
+> Task :core:stt:kspReleaseKotlin FROM-CACHE
+> Task :core:tts:extractReleaseAnnotations
+> Task :core:audio:createFullJarRelease
+> Task :core:audio:mergeReleaseConsumerProguardFiles
+> Task :core:audio:mergeReleaseJavaResource
+> Task :data:settings:generateReleaseLintVitalModel
+> Task :core:stt:extractReleaseAnnotations
+> Task :core:audio:syncReleaseLibJars
+> Task :core:audio:bundleReleaseLocalLintAar
+
+> Task :core:llm:compileReleaseKotlin
+w: Opt-in requirement marker 'androidx.compose.material3.ExperimentalMaterial3Api' is unresolved. Make sure it's present in the module dependencies.
+w: Opt-in requirement marker 'androidx.compose.material3.ExperimentalMaterial3ExpressiveApi' is unresolved. Make sure it's present in the module dependencies.
+w: Opt-in requirement marker 'androidx.compose.animation.ExperimentalSharedTransitionApi' is unresolved. Make sure it's present in the module dependencies.
+w: file:///D:/speakapp/core/llm/src/main/kotlin/com/speakpractice/core/llm/LiteRtLmChatModel.kt:67:9 Unused return value of 'runCatching'.
+w: file:///D:/speakapp/core/llm/src/main/kotlin/com/speakpractice/core/llm/LiteRtLmChatModel.kt:73:9 Unused return value of 'runCatching'.
+w: file:///D:/speakapp/core/llm/src/main/kotlin/com/speakpractice/core/llm/LiteRtLmChatModel.kt:74:9 Unused return value of 'runCatching'.
+
+> Task :core:audio:writeReleaseLintModelMetadata
+> Task :core:audio:generateReleaseLintVitalModel
+> Task :feature:feedback:kspReleaseKotlin
+> Task :feature:home:kspReleaseKotlin
+> Task :feature:stats:kspReleaseKotlin
+> Task :feature:feedback:extractReleaseAnnotations
+> Task :feature:home:extractReleaseAnnotations
+
+> Task :core:tts:compileReleaseKotlin
+w: Opt-in requirement marker 'androidx.compose.material3.ExperimentalMaterial3Api' is unresolved. Make sure it's present in the module dependencies.
+w: Opt-in requirement marker 'androidx.compose.material3.ExperimentalMaterial3ExpressiveApi' is unresolved. Make sure it's present in the module dependencies.
+w: Opt-in requirement marker 'androidx.compose.animation.ExperimentalSharedTransitionApi' is unresolved. Make sure it's present in the module dependencies.
+
+> Task :core:llm:compileReleaseJavaWithJavac FROM-CACHE
+> Task :feature:stats:extractReleaseAnnotations
+> Task :core:llm:transformReleaseClassesWithAsm FROM-CACHE
+
+> Task :core:stt:compileReleaseKotlin
+w: Opt-in requirement marker 'androidx.compose.material3.ExperimentalMaterial3Api' is unresolved. Make sure it's present in the module dependencies.
+w: Opt-in requirement marker 'androidx.compose.material3.ExperimentalMaterial3ExpressiveApi' is unresolved. Make sure it's present in the module dependencies.
+w: Opt-in requirement marker 'androidx.compose.animation.ExperimentalSharedTransitionApi' is unresolved. Make sure it's present in the module dependencies.
+
+> Task :core:design:generateReleaseLintModel
+> Task :core:llm:mergeReleaseGeneratedProguardFiles
+> Task :core:llm:exportReleaseConsumerProguardFiles
+> Task :core:llm:compressReleaseJavaRes FROM-CACHE
+> Task :core:llm:bundleLibRuntimeToJarRelease
+> Task :core:llm:bundleLibCompileToJarRelease
+> Task :core:design:mergeReleaseConsumerProguardFiles
+> Task :core:design:mergeReleaseJavaResource
+> Task :core:design:syncReleaseLibJars
+> Task :core:design:bundleReleaseLocalLintAar
+> Task :core:tts:compileReleaseJavaWithJavac FROM-CACHE
+> Task :core:tts:transformReleaseClassesWithAsm FROM-CACHE
+> Task :core:tts:bundleLibCompileToJarRelease
+> Task :core:tts:bundleLibRuntimeToJarRelease
+> Task :core:stt:compileReleaseJavaWithJavac FROM-CACHE
+> Task :core:stt:transformReleaseClassesWithAsm FROM-CACHE
+> Task :core:stt:bundleLibCompileToJarRelease
+> Task :core:stt:bundleLibRuntimeToJarRelease
+> Task :core:llm:generateReleaseLintModel
+> Task :core:permissions:generateReleaseLintModel
+> Task :feature:feedback:compileReleaseKotlin
+> Task :feature:onboarding:kspReleaseKotlin
+> Task :feature:feedback:compileReleaseJavaWithJavac
+> Task :feature:settings:kspReleaseKotlin
+> Task :feature:home:compileReleaseKotlin
+> Task :feature:feedback:transformReleaseClassesWithAsm
+> Task :feature:feedback:mergeReleaseGeneratedProguardFiles
+> Task :feature:feedback:exportReleaseConsumerProguardFiles
+> Task :core:tts:mergeReleaseGeneratedProguardFiles
+> Task :core:tts:exportReleaseConsumerProguardFiles
+> Task :core:stt:mergeReleaseGeneratedProguardFiles
+> Task :core:stt:exportReleaseConsumerProguardFiles
+> Task :feature:scripted:kspReleaseKotlin
+> Task :feature:feedback:bundleLibCompileToJarRelease
+> Task :feature:feedback:bundleLibRuntimeToJarRelease
+> Task :core:stt:compressReleaseJavaRes FROM-CACHE
+> Task :core:tts:compressReleaseJavaRes FROM-CACHE
+> Task :feature:feedback:compressReleaseJavaRes FROM-CACHE
+> Task :core:llm:createFullJarRelease
+> Task :core:stt:createFullJarRelease
+> Task :feature:live:kspReleaseKotlin
+> Task :core:stt:generateReleaseLintModel
+> Task :core:tts:createFullJarRelease
+> Task :feature:models:kspReleaseKotlin
+> Task :core:tts:generateReleaseLintModel
+> Task :feature:feedback:createFullJarRelease
+> Task :feature:home:compileReleaseJavaWithJavac
+> Task :feature:home:transformReleaseClassesWithAsm
+> Task :feature:home:mergeReleaseGeneratedProguardFiles
+
+> Task :feature:settings:compileReleaseKotlin
+w: file:///D:/speakapp/feature/settings/src/main/kotlin/com/speakpractice/feature/settings/SettingsScreen.kt:73:13 'fun Slider(value: Float, onValueChange: (Float) -> Unit, modifier: Modifier = ..., enabled: Boolean = ..., valueRange: ClosedFloatingPointRange<Float> = ..., steps: Int = ..., onValueChangeFinished: (() -> Unit)? = ..., colors: SliderColors = ..., interactionSource: MutableInteractionSource = ...): Unit' is deprecated. Use the Slider overload that accepts SliderState, onValueChange, and onValueChangeFinished instead.
+w: file:///D:/speakapp/feature/settings/src/main/kotlin/com/speakpractice/feature/settings/SettingsScreen.kt:124:40 'constructor(mask: Char = ...): PasswordVisualTransformation' is deprecated. The TextField flavors that use VisualTransformation are deprecated. Please refer to BasicSecureTextField and other SecureTextField composables for password inputs.
+
+> Task :feature:stats:compileReleaseKotlin
+> Task :feature:onboarding:compileReleaseKotlin
+> Task :feature:home:exportReleaseConsumerProguardFiles
+> Task :feature:home:bundleLibCompileToJarRelease
+> Task :feature:home:bundleLibRuntimeToJarRelease
+> Task :feature:home:compressReleaseJavaRes FROM-CACHE
+> Task :feature:home:createFullJarRelease
+> Task :feature:home:generateReleaseLintModel
+> Task :feature:onboarding:compileReleaseJavaWithJavac
+> Task :feature:stats:compileReleaseJavaWithJavac
+> Task :feature:home:mergeReleaseConsumerProguardFiles
+> Task :feature:stats:compressReleaseJavaRes FROM-CACHE
+> Task :data:settings:lintVitalAnalyzeRelease
+> Task :core:audio:lintVitalAnalyzeRelease
+> Task :data:scenarios:lintVitalAnalyzeRelease
+> Task :feature:home:mergeReleaseJavaResource
+> Task :feature:feedback:generateReleaseLintModel
+> Task :feature:scripted:extractReleaseAnnotations
+> Task :feature:feedback:mergeReleaseConsumerProguardFiles
+> Task :feature:models:extractReleaseAnnotations
+> Task :feature:feedback:mergeReleaseJavaResource
+> Task :core:tts:mergeReleaseConsumerProguardFiles
+> Task :core:tts:mergeReleaseJavaResource
+> Task :feature:live:compileReleaseKotlin
+> Task :feature:home:syncReleaseLibJars
+> Task :feature:settings:compileReleaseJavaWithJavac
+> Task :core:stt:mergeReleaseConsumerProguardFiles
+> Task :feature:home:bundleReleaseLocalLintAar
+> Task :feature:onboarding:compressReleaseJavaRes FROM-CACHE
+> Task :feature:settings:compressReleaseJavaRes FROM-CACHE
+> Task :core:tts:syncReleaseLibJars
+> Task :feature:stats:transformReleaseClassesWithAsm
+> Task :feature:feedback:syncReleaseLibJars
+> Task :feature:scripted:compileReleaseKotlin
+> Task :feature:live:extractReleaseAnnotations
+> Task :core:tts:bundleReleaseLocalLintAar
+> Task :core:stt:mergeReleaseJavaResource
+> Task :feature:feedback:bundleReleaseLocalLintAar
+> Task :feature:models:compileReleaseKotlin
+> Task :feature:onboarding:generateReleaseLintModel
+> Task :feature:onboarding:extractReleaseAnnotations
+> Task :feature:stats:generateReleaseLintModel
+> Task :feature:onboarding:mergeReleaseJavaResource
+> Task :feature:settings:transformReleaseClassesWithAsm
+> Task :feature:onboarding:transformReleaseClassesWithAsm
+> Task :feature:onboarding:mergeReleaseGeneratedProguardFiles
+> Task :feature:onboarding:exportReleaseConsumerProguardFiles
+> Task :core:llm:mergeReleaseConsumerProguardFiles
+> Task :feature:stats:mergeReleaseGeneratedProguardFiles
+> Task :core:llm:mergeReleaseJavaResource
+> Task :feature:stats:exportReleaseConsumerProguardFiles
+> Task :feature:onboarding:bundleLibCompileToJarRelease
+> Task :feature:onboarding:bundleLibRuntimeToJarRelease
+> Task :core:stt:syncReleaseLibJars
+> Task :feature:stats:mergeReleaseConsumerProguardFiles
+> Task :feature:stats:bundleLibCompileToJarRelease
+> Task :feature:onboarding:createFullJarRelease
+> Task :feature:onboarding:mergeReleaseConsumerProguardFiles
+> Task :feature:stats:mergeReleaseJavaResource
+> Task :core:stt:bundleReleaseLocalLintAar
+> Task :feature:stats:bundleLibRuntimeToJarRelease
+> Task :core:design:writeReleaseLintModelMetadata
+> Task :feature:onboarding:syncReleaseLibJars
+> Task :feature:settings:generateReleaseLintModel
+> Task :feature:stats:syncReleaseLibJars
+> Task :feature:settings:mergeReleaseGeneratedProguardFiles
+> Task :feature:stats:createFullJarRelease
+> Task :feature:onboarding:bundleReleaseLocalLintAar
+> Task :feature:settings:exportReleaseConsumerProguardFiles
+> Task :feature:settings:bundleLibCompileToJarRelease
+> Task :feature:stats:bundleReleaseLocalLintAar
+> Task :feature:settings:bundleLibRuntimeToJarRelease
+> Task :core:llm:syncReleaseLibJars
+> Task :core:llm:bundleReleaseLocalLintAar
+> Task :feature:scripted:compileReleaseJavaWithJavac
+> Task :feature:settings:createFullJarRelease
+> Task :feature:scripted:compressReleaseJavaRes FROM-CACHE
+> Task :feature:models:compileReleaseJavaWithJavac
+> Task :feature:settings:extractReleaseAnnotations
+> Task :feature:settings:mergeReleaseConsumerProguardFiles
+> Task :feature:settings:mergeReleaseJavaResource
+> Task :feature:models:compressReleaseJavaRes FROM-CACHE
+> Task :feature:scripted:generateReleaseLintModel
+> Task :feature:live:compileReleaseJavaWithJavac
+> Task :feature:scripted:mergeReleaseJavaResource
+> Task :feature:settings:syncReleaseLibJars
+> Task :feature:live:compressReleaseJavaRes FROM-CACHE
+> Task :feature:models:generateReleaseLintModel
+> Task :data:models:lintVitalAnalyzeRelease
+> Task :feature:models:mergeReleaseJavaResource
+> Task :core:design:generateReleaseLintVitalModel
+> Task :core:permissions:generateReleaseLintVitalModel
+> Task :feature:settings:bundleReleaseLocalLintAar
+> Task :feature:models:transformReleaseClassesWithAsm
+> Task :feature:scripted:transformReleaseClassesWithAsm
+> Task :feature:models:mergeReleaseGeneratedProguardFiles
+> Task :feature:models:exportReleaseConsumerProguardFiles
+> Task :feature:scripted:mergeReleaseGeneratedProguardFiles
+> Task :feature:scripted:exportReleaseConsumerProguardFiles
+> Task :feature:models:bundleLibCompileToJarRelease
+> Task :core:llm:generateReleaseLintVitalModel
+> Task :feature:live:generateReleaseLintModel
+> Task :feature:scripted:bundleLibRuntimeToJarRelease
+> Task :feature:scripted:bundleLibCompileToJarRelease
+> Task :feature:scripted:mergeReleaseConsumerProguardFiles
+> Task :feature:models:mergeReleaseConsumerProguardFiles
+> Task :feature:models:bundleLibRuntimeToJarRelease
+> Task :feature:scripted:createFullJarRelease
+> Task :feature:live:mergeReleaseJavaResource
+> Task :feature:live:transformReleaseClassesWithAsm
+> Task :feature:live:mergeReleaseGeneratedProguardFiles
+> Task :core:stt:generateReleaseLintVitalModel
+> Task :feature:live:exportReleaseConsumerProguardFiles
+> Task :core:tts:generateReleaseLintVitalModel
+> Task :feature:models:syncReleaseLibJars
+> Task :feature:scripted:syncReleaseLibJars
+> Task :feature:live:bundleLibCompileToJarRelease
+> Task :feature:feedback:generateReleaseLintVitalModel
+> Task :feature:models:createFullJarRelease
+> Task :feature:live:mergeReleaseConsumerProguardFiles
+> Task :feature:live:bundleLibRuntimeToJarRelease
+> Task :feature:scripted:bundleReleaseLocalLintAar
+> Task :feature:models:bundleReleaseLocalLintAar
+> Task :feature:home:generateReleaseLintVitalModel
+> Task :feature:live:syncReleaseLibJars
+> Task :feature:onboarding:generateReleaseLintVitalModel
+> Task :feature:live:createFullJarRelease
+> Task :feature:live:bundleReleaseLocalLintAar
+> Task :feature:settings:generateReleaseLintVitalModel
+> Task :feature:models:generateReleaseLintVitalModel
+> Task :feature:scripted:generateReleaseLintVitalModel
+> Task :feature:stats:generateReleaseLintVitalModel
+> Task :feature:live:generateReleaseLintVitalModel
+> Task :core:tts:lintVitalAnalyzeRelease
+> Task :core:stt:lintVitalAnalyzeRelease
+> Task :core:permissions:lintVitalAnalyzeRelease
+> Task :core:llm:lintVitalAnalyzeRelease
+> Task :core:design:lintVitalAnalyzeRelease
+> Task :feature:feedback:lintVitalAnalyzeRelease
+> Task :app:kspReleaseKotlin
+> Task :feature:onboarding:lintVitalAnalyzeRelease
+> Task :feature:home:lintVitalAnalyzeRelease
+> Task :feature:models:lintVitalAnalyzeRelease
+> Task :feature:live:lintVitalAnalyzeRelease
+> Task :feature:settings:lintVitalAnalyzeRelease
+
+> Task :app:compileReleaseKotlin
+w: file:///D:/speakapp/app/src/main/kotlin/com/speakpractice/app/navigation/AppNavHost.kt:78:101 'fun currentWindowAdaptiveInfo(supportLargeAndXLargeWidth: Boolean = ...): WindowAdaptiveInfo' is deprecated. Please use V2 version of this function to support L and XL width size classes.
+
+> Task :feature:scripted:lintVitalAnalyzeRelease
+> Task :app:compileReleaseJavaWithJavac
+> Task :app:hiltCollectClassesRelease
+> Task :app:hiltAggregateDepsRelease FROM-CACHE
+> Task :feature:stats:lintVitalAnalyzeRelease
+> Task :app:hiltJavaCompileRelease
+> Task :app:compressReleaseJavaRes FROM-CACHE
+> Task :app:mergeReleaseJavaResource
+> Task :app:generateReleaseLintVitalReportModel
+> Task :app:transformReleaseClassesWithAsm
+> Task :app:mergeReleaseGeneratedProguardFiles
+> Task :app:expandReleaseArtProfileWildcards
+> Task :app:lintVitalAnalyzeRelease
+> Task :app:lintVitalReportRelease
+> Task :app:lintVitalRelease
+> Task :app:produceReleaseComposeMapping
+> Task :app:reportReleaseComposeMappingErrors
+> Task :app:minifyReleaseWithR8
+> Task :app:mergeReleaseComposeMapping
+> Task :app:convertShrunkResourcesToBinaryRelease
+> Task :app:optimizeReleaseResources
+> Task :app:compileReleaseArtProfile
+> Task :app:packageRelease
+> Task :app:createReleaseApkListingFileRedirect
+> Task :app:assembleRelease
+
+[Incubating] Problems report is available at: file:///D:/speakapp/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 2m 34s
+706 actionable tasks: 508 executed, 187 from cache, 11 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.9.3/userguide/configuration_cache_enabling.html

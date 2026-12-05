@@ -1,0 +1,65 @@
+{
+  "id": "meet-a-neighbour",
+  "title": "Meet a new neighbour",
+  "category": "social",
+  "difficulty": "easy",
+  "estimatedMinutes": 3,
+  "description": "Introduce yourself, say where you work and make plans to meet.",
+  "hindiHint": "नए पड़ोसी से अपना परिचय दें और बताएँ आप क्या करते हैं।",
+  "character": { "name": "Arjun", "role": "new neighbour", "voice": "male" },
+  "start": "greet",
+  "turns": [
+    {
+      "id": "greet",
+      "line": "Hi! I just moved in next door. I'm Arjun. What's your name?",
+      "hint": "Say: Nice to meet you, I am …",
+      "expects": [
+        {
+          "id": "name",
+          "patterns": ["my name is \\w+", "\\b(i am|this is|call me) \\w+"],
+          "keywords": ["nice to meet"],
+          "examples": ["Nice to meet you, I am Pooja"],
+          "slots": [{ "name": "name", "type": "name" }],
+          "next": "work"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "line": "Nice to meet you too! What do you do?",
+      "hint": "Say: I work as a … Or: I am a student.",
+      "expects": [
+        {
+          "id": "job",
+          "keywords": ["work", "working", "job", "student", "study", "teacher", "engineer", "business", "office", "company", "nurse", "home"],
+          "examples": ["I work as a teacher", "I am a student at a college nearby"],
+          "next": "area"
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "line": "Oh, interesting! I'm new in this area. Is there a good place to buy vegetables nearby?",
+      "hint": "Say: Yes, there is a market near the bus stop.",
+      "expects": [
+        {
+          "id": "place",
+          "keywords": ["market", "shop", "store", "near", "nearby", "street", "corner", "mandi", "supermarket", "app", "online"],
+          "examples": ["Yes, there is a market near the bus stop", "There is a supermarket on the main road"],
+          "next": "plan"
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "line": "Thanks a lot! Would you like to come over for tea this weekend?",
+      "hint": "Say: Sure, I would love to. Or: Sorry, I am busy this weekend.",
+      "expects": [
+        { "id": "yes", "keywords": ["sure", "yes", "love to", "ok", "great", "happy to"], "examples": ["Sure, I would love to"], "next": "bye-yes" },
+        { "id": "no", "keywords": ["sorry", "busy", "can't", "cannot", "next time", "another time"], "examples": ["Sorry, I am busy this weekend. Maybe next time"], "next": "bye-no" }
+      ]
+    },
+    { "id": "bye-yes", "line": "Wonderful! See you on Sunday evening then.", "end": true },
+    { "id": "bye-no", "line": "No problem at all. Let's plan another day!", "end": true }
+  ]
+}

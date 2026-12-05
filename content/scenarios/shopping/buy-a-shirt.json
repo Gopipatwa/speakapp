@@ -1,0 +1,94 @@
+{
+  "id": "buy-a-shirt",
+  "title": "Buy a shirt",
+  "category": "shopping",
+  "difficulty": "easy",
+  "estimatedMinutes": 3,
+  "description": "Ask for a shirt in your size and colour, try it and pay.",
+  "hindiHint": "Shop में अपना size और colour बताएँ, फिर trial room के बारे में पूछें।",
+  "character": { "name": "Meera", "role": "shop assistant", "voice": "female" },
+  "start": "greet",
+  "turns": [
+    {
+      "id": "greet",
+      "line": "Hello! Are you looking for something special today?",
+      "hint": "Say: I am looking for a shirt.",
+      "expects": [
+        { "id": "shirt", "keywords": ["shirt", "t shirt", "kurta", "top"], "examples": ["I am looking for a shirt", "Do you have formal shirts"], "next": "size" },
+        { "id": "browsing", "keywords": ["just looking", "browsing", "just seeing"], "examples": ["I am just looking"], "next": "browsing" }
+      ]
+    },
+    {
+      "id": "browsing",
+      "line": "No problem, take your time. By the way, shirts are twenty percent off today. Would you like to see some?",
+      "hint": "Say: Yes, please show me.",
+      "expects": [
+        { "id": "yes", "keywords": ["yes", "ok", "show", "please"], "examples": ["Yes please show me"], "next": "size" }
+      ]
+    },
+    {
+      "id": "size",
+      "line": "Sure. What size do you wear?",
+      "hint": "Say your size: Medium. Or: Size forty.",
+      "expects": [
+        {
+          "id": "size",
+          "keywords": ["small", "medium", "large", "extra large", "xl", "xxl"],
+          "patterns": ["\\b(3[6-9]|4[0-6])\\b"],
+          "examples": ["Medium please", "I wear size forty"],
+          "slots": [{ "name": "size", "type": "oneOf", "options": ["extra large", "small", "medium", "large", "xl", "xxl"] }],
+          "next": "colour"
+        }
+      ]
+    },
+    {
+      "id": "colour",
+      "line": "And which colour do you like?",
+      "hint": "Name a colour: A blue one, please.",
+      "expects": [
+        {
+          "id": "colour",
+          "keywords": ["blue", "white", "black", "green", "red", "pink", "grey", "gray", "yellow", "brown", "maroon"],
+          "examples": ["A blue one please", "Do you have it in white"],
+          "slots": [{ "name": "colour", "type": "oneOf", "options": ["blue", "white", "black", "green", "red", "pink", "grey", "gray", "yellow", "brown", "maroon"] }],
+          "next": "trial"
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "line": "Here is a {colour} shirt. Would you like to try it on?",
+      "hint": "Ask: Yes, where is the trial room?",
+      "expects": [
+        { "id": "try", "keywords": ["trial", "try", "changing room", "yes"], "examples": ["Yes, where is the trial room"], "next": "fits" },
+        { "id": "no-try", "keywords": ["no", "buy", "take it", "pack"], "examples": ["No, I will take it"], "next": "pay" }
+      ]
+    },
+    {
+      "id": "fits",
+      "line": "The trial room is on the left. How does it fit?",
+      "hint": "Say: It fits well. Or: It is a bit tight.",
+      "expects": [
+        { "id": "good", "keywords": ["fits", "good", "perfect", "nice", "fine"], "examples": ["It fits well", "It is perfect"], "next": "pay" },
+        { "id": "tight", "keywords": ["tight", "small", "loose", "big", "long", "short"], "examples": ["It is a bit tight", "It is too loose"], "next": "exchange" }
+      ]
+    },
+    {
+      "id": "exchange",
+      "line": "No problem, let me get you another size. Here, try this one. Is this better?",
+      "hint": "Say: Yes, this is better.",
+      "expects": [
+        { "id": "better", "keywords": ["yes", "better", "good", "fine", "perfect"], "examples": ["Yes, this is better"], "next": "pay" }
+      ]
+    },
+    {
+      "id": "pay",
+      "line": "Great choice. You can pay at the counter. Cash, card or UPI?",
+      "hint": "Say: By card, please.",
+      "expects": [
+        { "id": "pay", "keywords": ["cash", "card", "upi", "gpay", "paytm", "scan"], "examples": ["By card please", "I will pay by UPI"], "next": "bye" }
+      ]
+    },
+    { "id": "bye", "line": "Thank you for shopping with us. Have a nice day!", "end": true }
+  ]
+}

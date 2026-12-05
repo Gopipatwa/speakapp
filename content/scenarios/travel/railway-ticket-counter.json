@@ -1,0 +1,78 @@
+{
+  "id": "railway-ticket-counter",
+  "title": "Buy a train ticket",
+  "category": "travel",
+  "difficulty": "medium",
+  "estimatedMinutes": 4,
+  "description": "Ask for a ticket, the class, the train time and the platform.",
+  "hindiHint": "Ticket counter पर destination, class और platform पूछें।",
+  "character": { "name": "Mr Sharma", "role": "ticket clerk", "voice": "male" },
+  "start": "greet",
+  "turns": [
+    {
+      "id": "greet",
+      "line": "Next, please. Where do you want to go?",
+      "hint": "Say a city: One ticket to Pune, please.",
+      "expects": [
+        {
+          "id": "destination",
+          "keywords": ["mumbai", "pune", "delhi", "jaipur", "chennai", "bangalore", "bengaluru", "kolkata", "hyderabad", "agra", "goa", "lucknow", "ahmedabad"],
+          "patterns": ["\\bto \\w+"],
+          "examples": ["One ticket to Pune please", "I want to go to Jaipur"],
+          "slots": [{ "name": "city", "type": "oneOf", "options": ["mumbai", "pune", "delhi", "jaipur", "chennai", "bangalore", "bengaluru", "kolkata", "hyderabad", "agra", "goa", "lucknow", "ahmedabad"] }],
+          "next": "when"
+        }
+      ]
+    },
+    {
+      "id": "when",
+      "line": "To {city}. For today or another day?",
+      "hint": "Say: For today. Or: For tomorrow morning.",
+      "expects": [
+        { "id": "today", "keywords": ["today", "now", "tonight", "this evening"], "examples": ["For today please"], "next": "class" },
+        { "id": "later", "keywords": ["tomorrow", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "next week"], "examples": ["For tomorrow morning"], "next": "class" }
+      ]
+    },
+    {
+      "id": "class",
+      "line": "Which class? Sleeper, AC three tier, or AC chair car?",
+      "hint": "Choose one: AC three tier, please.",
+      "expects": [
+        {
+          "id": "class",
+          "keywords": ["sleeper", "ac", "three tier", "3 tier", "chair car", "general", "second class", "first class"],
+          "examples": ["AC three tier please", "Sleeper class"],
+          "next": "question"
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "line": "That is eight hundred and fifty rupees. Anything else?",
+      "hint": "Ask: What time does the train leave? or Which platform?",
+      "expects": [
+        { "id": "time", "keywords": ["time", "when", "leave", "depart", "timing"], "examples": ["What time does the train leave"], "next": "time-answer" },
+        { "id": "platform", "keywords": ["platform"], "examples": ["Which platform is it"], "next": "platform-answer" },
+        { "id": "nothing", "keywords": ["no", "nothing", "that's all", "thank you"], "examples": ["No, that's all, thank you"], "next": "bye" }
+      ]
+    },
+    {
+      "id": "time-answer",
+      "line": "It leaves at six forty-five. Do you want to know the platform also?",
+      "hint": "Say: Yes, which platform?",
+      "expects": [
+        { "id": "platform", "keywords": ["yes", "platform", "which"], "examples": ["Yes, which platform"], "next": "platform-answer" },
+        { "id": "no", "keywords": ["no", "thank you", "that's all"], "examples": ["No, thank you"], "next": "bye" }
+      ]
+    },
+    {
+      "id": "platform-answer",
+      "line": "Platform number four. Please reach fifteen minutes early.",
+      "hint": "Say: Okay, thank you very much.",
+      "expects": [
+        { "id": "thanks", "keywords": ["thank", "thanks", "ok", "okay", "sure"], "examples": ["Okay, thank you very much"], "next": "bye" }
+      ]
+    },
+    { "id": "bye", "line": "Here is your ticket. Happy journey!", "end": true }
+  ]
+}

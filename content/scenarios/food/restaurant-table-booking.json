@@ -1,0 +1,79 @@
+{
+  "id": "restaurant-table-booking",
+  "title": "Book a table by phone",
+  "category": "food",
+  "difficulty": "medium",
+  "estimatedMinutes": 4,
+  "description": "Reserve a table for dinner: number of people, time and your name.",
+  "hindiHint": "Restaurant में table book करें: कितने लोग, कौन सा time, और आपका नाम।",
+  "character": { "name": "Rohan", "role": "restaurant host", "voice": "male" },
+  "start": "greet",
+  "turns": [
+    {
+      "id": "greet",
+      "line": "Good evening, Spice Garden restaurant. How can I help you?",
+      "hint": "Say: I would like to book a table.",
+      "expects": [
+        {
+          "id": "book",
+          "keywords": ["book", "reserve", "reservation", "table"],
+          "examples": ["I would like to book a table", "Can I reserve a table for tonight"],
+          "next": "people"
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "line": "Certainly. For how many people?",
+      "hint": "Say a number: For four people.",
+      "expects": [
+        {
+          "id": "count",
+          "patterns": ["\\b(\\d+|one|two|three|four|five|six|seven|eight|nine|ten|twelve)\\b"],
+          "examples": ["For four people", "We are three"],
+          "slots": [{ "name": "people", "type": "number" }],
+          "next": "time"
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "line": "A table for {people}. What time would you like to come?",
+      "hint": "Say a time: At eight pm. Or: Around seven thirty.",
+      "expects": [
+        {
+          "id": "when",
+          "keywords": ["pm", "am", "o'clock", "evening", "night", "tonight", "tomorrow", "thirty"],
+          "patterns": ["\\b\\d{1,2}(:\\d{2})?\\b"],
+          "examples": ["At eight pm", "Around seven thirty tonight"],
+          "slots": [{ "name": "time", "type": "time" }],
+          "next": "name"
+        }
+      ]
+    },
+    {
+      "id": "name",
+      "line": "Yes, we have a table at {time}. May I have your name, please?",
+      "hint": "Say: My name is … Use your own name.",
+      "expects": [
+        {
+          "id": "name",
+          "patterns": ["my name is \\w+", "^(i am|this is|it is) \\w+"],
+          "examples": ["My name is Anil Kumar", "It's Sneha"],
+          "slots": [{ "name": "name", "type": "name" }],
+          "next": "request"
+        }
+      ]
+    },
+    {
+      "id": "request",
+      "line": "Thank you, {name}. Any special request, like a window seat or a birthday?",
+      "hint": "Ask for something, or say: No, that's all.",
+      "expects": [
+        { "id": "special", "keywords": ["window", "birthday", "cake", "quiet", "corner", "outside", "high chair", "anniversary"], "examples": ["A window seat please", "It's my mother's birthday"], "next": "confirm" },
+        { "id": "none", "keywords": ["no", "nothing", "that's all", "that is all"], "examples": ["No, that's all", "Nothing else, thank you"], "next": "confirm" }
+      ]
+    },
+    { "id": "confirm", "line": "Noted. Your table is booked. We look forward to seeing you!", "end": true }
+  ]
+}

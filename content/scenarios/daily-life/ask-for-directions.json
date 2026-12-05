@@ -1,0 +1,53 @@
+{
+  "id": "ask-for-directions",
+  "title": "Ask for directions",
+  "category": "daily-life",
+  "difficulty": "easy",
+  "estimatedMinutes": 3,
+  "description": "Politely stop someone and ask the way to the metro station.",
+  "hindiHint": "किसी से politely रास्ता पूछें: \"Excuse me, how do I get to…\"",
+  "character": { "name": "Sunita", "role": "passer-by", "voice": "female" },
+  "start": "greet",
+  "turns": [
+    {
+      "id": "greet",
+      "line": "Yes? Can I help you?",
+      "hint": "Say: Excuse me, how do I get to the metro station?",
+      "expects": [
+        {
+          "id": "ask",
+          "keywords": ["metro", "station", "how do i get", "way to", "where is", "directions", "bus stop"],
+          "examples": ["Excuse me, how do I get to the metro station", "Where is the nearest metro station"],
+          "next": "directions"
+        }
+      ]
+    },
+    {
+      "id": "directions",
+      "line": "Go straight down this road, then turn left at the traffic signal. The station is next to the bank.",
+      "hint": "Check you understood: So, straight and then left at the signal?",
+      "expects": [
+        { "id": "confirm", "keywords": ["straight", "left", "signal", "bank", "so"], "examples": ["So, straight and then left at the signal"], "next": "far" },
+        { "id": "repeat", "keywords": ["again", "repeat", "sorry", "pardon", "didn't understand", "slowly"], "examples": ["Sorry, can you repeat that please"], "next": "repeat" }
+      ]
+    },
+    {
+      "id": "repeat",
+      "line": "Of course. Straight. Then left at the signal. The station is next to the bank.",
+      "hint": "Say: Got it, thank you. Is it far?",
+      "expects": [
+        { "id": "far", "keywords": ["far", "how long", "minutes", "walk"], "examples": ["Is it far from here"], "next": "far" },
+        { "id": "thanks", "keywords": ["got it", "thank", "ok", "understood"], "examples": ["Got it, thank you"], "next": "far" }
+      ]
+    },
+    {
+      "id": "far",
+      "line": "It is about a ten minute walk. You can also take an auto.",
+      "hint": "Say: Thank you so much for your help!",
+      "expects": [
+        { "id": "thanks", "keywords": ["thank", "thanks", "helpful", "ok", "great"], "examples": ["Thank you so much for your help"], "next": "bye" }
+      ]
+    },
+    { "id": "bye", "line": "You're welcome. Have a nice day!", "end": true }
+  ]
+}

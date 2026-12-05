@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="live_title">Just talk</string>
+    <string name="live_back">Back</string>
+    <string name="live_no_model">No chat partner yet</string>
+    <string name="live_no_model_body">Calls need a small chat model on your phone. Download one once over Wi-Fi; after that, calls work offline. Scenarios work without it.</string>
+    <string name="live_open_models">Choose a model</string>
+    <string name="live_end">End call</string>
+    <string name="live_calling">Calling…</string>
+    <string name="live_connecting">Connecting to %1$s…</string>
+    <string name="live_status_listening">Listening… speak any time</string>
+    <string name="live_status_thinking">%1$s is thinking…</string>
+    <string name="live_status_speaking">Speaking · tap to interrupt</string>
+    <string name="live_status_muted">You are muted</string>
+    <string name="live_hung_up">Call ended · %1$s hung up</string>
+    <string name="live_mute">Mute</string>
+    <string name="live_unmute">Unmute</string>
+    <string name="live_speaker">Speaker</string>
+    <string name="live_earpiece">Earpiece</string>
+    <string name="live_headset">Headset</string>
+    <string name="live_transcript">Transcript</string>
+    <string name="live_you">You</string>
+
+    <string name="setup_title">Who do you want to talk to?</string>
+    <string name="setup_subtitle">Pick a partner and a topic. You can hang up any time.</string>
+    <string name="setup_call">Call %1$s</string>
+    <string name="setup_custom_title">Or talk about your own topic</string>
+    <string name="setup_custom_hint">For example: cricket, my village, a movie I liked</string>
+    <string name="setup_voice_short">Voice: %1$s</string>
+    <string name="setup_voice_title">%1$s\'s voice: %2$s</string>
+    <string name="setup_voice_missing">%1$s · %2$d MB download. Until then, the phone\'s own voice is used.</string>
+    <string name="setup_voice_downloading">Downloading… you can call now; the new voice starts with your next call.</string>
+    <string name="setup_voice_off">Downloaded. Calls use the phone\'s voice right now.</string>
+    <string name="setup_voice_in_use">%1$s · ready, works offline</string>
+    <string name="setup_voice_failed">Download failed. Check the internet and try again.</string>
+    <string name="setup_voice_download">Download</string>
+    <string name="setup_voice_use">Use it</string>
+    <string name="setup_sample_play">Listen</string>
+    <string name="setup_sample_stop">Stop</string>
+    <string name="setup_sample_failed">Could not play the sample. It needs the internet.</string>
+</resources>

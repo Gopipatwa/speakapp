@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_greeting">Let\'s talk!</string>
+    <string name="home_scenario">Practice a scenario</string>
+    <string name="home_scenario_sub">%1$d real-life conversations</string>
+    <string name="home_live">Just talk</string>
+    <string name="home_live_sub">Free chat about anything</string>
+    <string name="home_continue">Continue practising</string>
+    <string name="home_again">Again</string>
+    <string name="home_recent">Recent conversations</string>
+    <string name="home_see_all">See all</string>
+    <string name="home_streak">days in a row. Keep it going!</string>
+    <string name="home_streak_start">Practise today to start a streak</string>
+    <string name="browser_title">Scenarios</string>
+    <string name="browser_back">Back</string>
+    <string name="browser_search">Search scenarios</string>
+    <string name="browser_minutes">%1$d min</string>
+    <string name="browser_pick">Pick a scenario to see details</string>
+    <string name="browser_with">With %1$s, %2$s</string>
+    <string name="browser_start">Start</string>
+    <string name="difficulty_easy">Easy</string>
+    <string name="difficulty_medium">Medium</string>
+    <string name="difficulty_hard">Hard</string>
+</resources>

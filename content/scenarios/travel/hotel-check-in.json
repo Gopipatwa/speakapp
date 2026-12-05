@@ -1,0 +1,72 @@
+{
+  "id": "hotel-check-in",
+  "title": "Check in at a hotel",
+  "category": "travel",
+  "difficulty": "easy",
+  "estimatedMinutes": 3,
+  "description": "Give your booking name, show ID and ask about breakfast and Wi-Fi.",
+  "hindiHint": "Hotel reception पर booking name बताएँ और breakfast के बारे में पूछें।",
+  "character": { "name": "Kavya", "role": "hotel receptionist", "voice": "female" },
+  "start": "greet",
+  "turns": [
+    {
+      "id": "greet",
+      "line": "Good afternoon, welcome to Hotel Sunrise. Do you have a booking?",
+      "hint": "Say: Yes, I have a booking under the name …",
+      "expects": [
+        {
+          "id": "booking",
+          "keywords": ["booking", "reservation", "booked", "yes"],
+          "examples": ["Yes, I have a booking under the name Verma"],
+          "slots": [{ "name": "name", "type": "name" }],
+          "next": "id"
+        },
+        { "id": "no-booking", "keywords": ["no", "room available", "walk in"], "examples": ["No, do you have a room available"], "next": "walk-in" }
+      ]
+    },
+    {
+      "id": "walk-in",
+      "line": "Yes, we have a double room for two thousand five hundred rupees a night. Shall I book it?",
+      "hint": "Say: Yes, please book it.",
+      "expects": [
+        { "id": "yes", "keywords": ["yes", "ok", "book", "fine", "sure"], "examples": ["Yes, please book it"], "next": "id" }
+      ]
+    },
+    {
+      "id": "id",
+      "line": "Thank you. May I see an ID card, please? Aadhaar or driving licence is fine.",
+      "hint": "Say: Sure, here is my Aadhaar card.",
+      "expects": [
+        { "id": "id", "keywords": ["here", "aadhaar", "aadhar", "licence", "license", "passport", "id", "sure"], "examples": ["Sure, here is my Aadhaar card"], "next": "questions" }
+      ]
+    },
+    {
+      "id": "questions",
+      "line": "All done. Your room is three zero five on the third floor. Any questions?",
+      "hint": "Ask: What time is breakfast? or What is the Wi-Fi password?",
+      "expects": [
+        { "id": "breakfast", "keywords": ["breakfast", "food", "restaurant"], "examples": ["What time is breakfast"], "next": "breakfast" },
+        { "id": "wifi", "keywords": ["wifi", "wi fi", "internet", "password"], "examples": ["What is the Wi-Fi password"], "next": "wifi" },
+        { "id": "none", "keywords": ["no", "nothing", "that's all"], "examples": ["No, thank you"], "next": "bye" }
+      ]
+    },
+    {
+      "id": "breakfast",
+      "line": "Breakfast is from seven to ten in the restaurant on the ground floor. Anything else?",
+      "hint": "Say: No, thank you. Or ask about the Wi-Fi.",
+      "expects": [
+        { "id": "wifi", "keywords": ["wifi", "wi fi", "internet", "password"], "examples": ["What is the Wi-Fi password"], "next": "wifi" },
+        { "id": "none", "keywords": ["no", "nothing", "thank", "that's all"], "examples": ["No, thank you"], "next": "bye" }
+      ]
+    },
+    {
+      "id": "wifi",
+      "line": "The Wi-Fi password is on the card in your room. Anything else I can help with?",
+      "hint": "Say: No, that's all. Thank you.",
+      "expects": [
+        { "id": "none", "keywords": ["no", "nothing", "thank", "that's all", "ok"], "examples": ["No, that's all, thank you"], "next": "bye" }
+      ]
+    },
+    { "id": "bye", "line": "Enjoy your stay with us!", "end": true }
+  ]
+}

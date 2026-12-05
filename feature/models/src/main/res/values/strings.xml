@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="models_title">Models</string>
+    <string name="models_ram">This phone has about %1$d GB of memory.</string>
+    <string name="models_chat">Chat models (live chat)</string>
+    <string name="models_speech">Listening</string>
+    <string name="models_voices">Live chat voices</string>
+    <string name="models_min_ram">%1$d GB+ RAM</string>
+    <string name="models_recommended">Recommended</string>
+    <string name="models_too_big">May be slow here</string>
+    <string name="models_gated">Needs licence</string>
+    <string name="models_licence">Licence: %1$s</string>
+    <string name="models_cancel">Cancel</string>
+    <string name="models_verifying">Checking the file…</string>
+    <string name="models_extracting">Unpacking…</string>
+    <string name="models_use">Use</string>
+    <string name="models_in_use">In use</string>
+    <string name="models_speed_test">Speed test</string>
+    <string name="models_delete">Delete</string>
+    <string name="models_download">Download</string>
+    <string name="models_import">Import file</string>
+    <string name="models_licence_fix">How to unlock this model</string>
+    <string name="models_licence_title">Unlock %1$s</string>
+    <string name="models_licence_intro">This model is free, but its maker asks you to accept their licence first. It takes about a minute, on the Hugging Face website.</string>
+    <string name="models_licence_step1">1. Open the model page, sign in, and tap “Agree and access repository”.</string>
+    <string name="models_licence_open_page">Open model page</string>
+    <string name="models_licence_step2">2. Create an access token. The “Read” type is enough.</string>
+    <string name="models_licence_open_tokens">Create access token</string>
+    <string name="models_licence_step3">3. Paste the token in Settings, tap Save, then come back and tap Download.</string>
+    <string name="models_licence_has_token">You already saved a token. If the download still fails, accept the licence on the model page with the same account, then try again.</string>
+    <string name="models_licence_settings">Go to Settings</string>
+    <string name="models_licence_close">Close</string>
+    <string name="models_sample_play">Listen</string>
+    <string name="models_sample_stop">Stop</string>
+</resources>

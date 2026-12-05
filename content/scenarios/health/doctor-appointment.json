@@ -1,0 +1,76 @@
+{
+  "id": "doctor-appointment",
+  "title": "See a doctor",
+  "category": "health",
+  "difficulty": "medium",
+  "estimatedMinutes": 4,
+  "description": "Describe your symptoms, how long you have had them, and ask about medicine.",
+  "hindiHint": "Doctor को अपनी problem बताएँ: कहाँ दर्द है और कब से।",
+  "character": { "name": "Dr Iyer", "role": "doctor", "voice": "female" },
+  "start": "greet",
+  "turns": [
+    {
+      "id": "greet",
+      "line": "Hello, please sit down. What seems to be the problem?",
+      "hint": "Describe it: I have a fever and a sore throat.",
+      "expects": [
+        {
+          "id": "symptom",
+          "keywords": ["fever", "cold", "cough", "headache", "pain", "sore throat", "stomach", "vomiting", "body ache", "dizzy", "not feeling well"],
+          "examples": ["I have a fever and a sore throat", "I have a bad headache"],
+          "slots": [{ "name": "symptom", "type": "oneOf", "options": ["fever", "cold", "cough", "headache", "sore throat", "stomach pain", "body ache", "vomiting", "pain"] }],
+          "next": "since"
+        }
+      ]
+    },
+    {
+      "id": "since",
+      "line": "I see, {symptom}. Since when have you had this?",
+      "hint": "Say: Since two days. Or: Since yesterday.",
+      "expects": [
+        {
+          "id": "since",
+          "keywords": ["since", "days", "day", "yesterday", "week", "morning", "night", "hours"],
+          "examples": ["Since two days", "From yesterday morning"],
+          "next": "other"
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "line": "Do you have any other problem, like body pain or loss of appetite?",
+      "hint": "Say: Yes, I also have body pain. Or: No, only this.",
+      "expects": [
+        { "id": "yes", "keywords": ["yes", "also", "body pain", "appetite", "tired", "weak"], "examples": ["Yes, I also feel very tired"], "next": "allergy" },
+        { "id": "no", "keywords": ["no", "only", "nothing else"], "examples": ["No, only this"], "next": "allergy" }
+      ]
+    },
+    {
+      "id": "allergy",
+      "line": "Are you allergic to any medicine?",
+      "hint": "Say: No, I am not allergic. Or name the medicine.",
+      "expects": [
+        { "id": "no", "keywords": ["no", "not allergic", "none"], "examples": ["No, I am not allergic to anything"], "next": "advice" },
+        { "id": "yes", "keywords": ["yes", "allergic", "penicillin", "sulpha", "aspirin"], "examples": ["Yes, I am allergic to penicillin"], "next": "advice" }
+      ]
+    },
+    {
+      "id": "advice",
+      "line": "Okay. Take this tablet twice a day after food, drink warm water and rest. Any questions?",
+      "hint": "Ask: Should I come back for a check-up? or Can I go to work?",
+      "expects": [
+        { "id": "question", "keywords": ["come back", "check up", "work", "office", "school", "how many days", "eat"], "examples": ["Should I come back for a check-up", "Can I go to work tomorrow"], "next": "answer" },
+        { "id": "none", "keywords": ["no", "thank you", "thanks", "ok"], "examples": ["No, thank you doctor"], "next": "bye" }
+      ]
+    },
+    {
+      "id": "answer",
+      "line": "Rest for two days. If the fever does not go down, come back on Friday.",
+      "hint": "Say: Okay, thank you, doctor.",
+      "expects": [
+        { "id": "thanks", "keywords": ["thank", "thanks", "ok", "okay", "sure"], "examples": ["Okay, thank you, doctor"], "next": "bye" }
+      ]
+    },
+    { "id": "bye", "line": "Take care and get well soon.", "end": true }
+  ]
+}
